@@ -3,7 +3,7 @@
 // task_start, task_complete, export, cta_click, input_valid, limit_confirmed,
 // task_failed, checkout_started, purchase and so on. The route itself never
 // 404s: an unparseable or out-of-contract body is a 4xx that names the problem,
-// and everything accepted answers 2xx whether or not the row was stored.
+// and success requires a stored row.
 import { json } from "./api.mjs";
 
 const NAME_RE = /^[a-z][a-z0-9_]{1,39}$/;
@@ -22,6 +22,7 @@ const SERVER_ONLY = new Set([
 const PROP_ALLOW = new Set([
   "site_version_id", "probe", "entrance", "ref", "retry", "sample", "demo",
   "source", "offer_id", "variant", "moment", "plan_id", "reason", "kind",
+  "utm_source", "utm_medium", "utm_campaign", "utm_content",
   "where", "bytes", "ms", "count", "limit", "attempt",
 ]);
 const AGGREGATE_DROP = new Set(["attempt_id", "ref", "plan_id"]);
@@ -62,7 +63,7 @@ function cleanProps(raw, aggregate) {
     if (value === null || value === undefined) continue;
     const type = typeof value;
     if (type !== "string" && type !== "number" && type !== "boolean") continue;
-    if (type === "string" && (value.length > 120 || /[<>]/.test(value))) continue;
+    if (type === "string" && (value.length > 120 || /[<>@?]/.test(value))) continue;
     props[key] = value;
     count += 1;
   }
@@ -72,7 +73,7 @@ function cleanProps(raw, aggregate) {
 export async function handleEvents(request, env, ctx) {
   if (request.method !== "POST") return json({ error: "method_not_allowed" }, 405);
 
-  const visitor = request.headers.get("cf-connecting-ip") || "unknown";
+  const visitor = request.headers.get("x-shipsite-qa-visit") || request.headers.get("cf-connecting-ip") || "unknown";
   if (limited(visitor)) return json({ error: "rate_limited" }, 429);
 
   let body;
@@ -90,9 +91,10 @@ export async function handleEvents(request, env, ctx) {
   if (SERVER_ONLY.has(name)) return json({ error: "server_only_event" }, 400);
 
   const path = typeof body.path === "string" && body.path.startsWith("/") && body.path.length <= 256
-    ? body.path
+    ? body.path.split(/[?#]/, 1)[0]
     : "/";
-  const sid = typeof body.sid === "string" && /^[0-9a-f]{8,64}$/i.test(body.sid) ? body.sid.toLowerCase() : "";
+  // Aggregate analytics: no session identifiers, even in a forged payload.
+  const sid = "";
   const props = cleanProps(body.props, !sid);
 
   // A probe or QA visit is marked on the stored row, never dropped, so the
@@ -102,16 +104,13 @@ export async function handleEvents(request, env, ctx) {
   const id = "evt_" + hex16();
   const occurredAt = new Date().toISOString();
 
-  // A missing or broken binding must not fail a fire-and-forget measurement:
-  // the route answers 2xx either way and never 404s or 5xxs the page.
   try {
     const insert = env.DB.prepare(
       "INSERT INTO shipsite_events (id, name, path, props, occurred_at, sid) VALUES (?, ?, ?, ?, ?, ?)",
     ).bind(id, name, path, JSON.stringify(props), occurredAt, sid);
-    if (ctx && typeof ctx.waitUntil === "function") ctx.waitUntil(insert.run());
-    else await insert.run();
-  } catch (error) {
-    try { console.warn("event_store_failed", String((error && error.message) || error).slice(0, 160)); } catch {}
+    await insert.run();
+  } catch {
+    return json({ error: "event_store_unavailable" }, 503);
   }
   return json({ ok: true }, 202);
 }

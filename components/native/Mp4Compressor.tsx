@@ -112,7 +112,7 @@ export default function Mp4Compressor({ strings }: { strings: UiStrings }) {
 
   // One measurement helper (lib/shipsite-events.ts) reports each event only
   // when it happens. A failed task keeps the same short code the page shows.
-  const failWith = (code: string) => {
+  const failWith = (code: ErrorCode) => {
     setErrorCode(code);
     track("task_failed", { reason: code });
   };
