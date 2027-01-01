@@ -12,13 +12,133 @@
 // that does import it ships only these strings, never lib/site-config.json.
 // A new language is then a data change: add its entry below and its pages
 // under /{code}/, and no component changes.
-//
-// The site's to write and extend: the starter ships it empty.
 
 /** Every string the site's code uses, in the primary language. */
 const primary = {
-  // toolStart: "Start",
-  // toolErrorTooLarge: "This file is over {limit}. Trim it or pick a smaller one.",
+  // Site chrome
+  skipToContent: "Skip to main content",
+  menu: "Menu",
+  closeMenu: "Close menu",
+
+  // Tool inputs
+  chooseFile: "Choose an MP4",
+  dropHere: "Drag an MP4 here, or",
+  browse: "browse your files",
+  fileNote: "MP4 only · compressed on your device · nothing is uploaded",
+  limitLabel: "Target file size (MB)",
+  limitHint: "The tool aims just under it and reports the exact bytes.",
+  resolutionLabel: "Resolution",
+  resKeep: "Keep original",
+  res1080: "1080p",
+  res720: "720p",
+  res480: "480p",
+  audioLabel: "Audio track",
+  audioKeep: "Keep audio (128 kbps)",
+  audioDrop: "Remove audio",
+  compress: "Compress",
+  notReadyHint: "Choose an MP4 to start. The button begins once a file is in.",
+  missingLimit: "Type a target file size greater than 0.",
+
+  // Working states
+  stageRead: "Reading the video…",
+  stageVideo: "Encoding video",
+  stageAudio: "Encoding audio",
+  stageWrite: "Writing the MP4…",
+  updating: "Updating with your new settings…",
+
+  // Result receipt
+  resultTitle: "Fits under your limit",
+  receiptLength: "Length",
+  receiptTarget: "Your limit",
+  receiptOriginal: "Original",
+  receiptCompressed: "Compressed",
+  receiptSaved: "Saved",
+  receiptVideo: "Video",
+  receiptAudio: "Audio",
+  receiptAudioNone: "no audio track",
+  receiptOutput: "Output",
+  receiptBitrate: "Video bitrate",
+  sampleTag: "Sample preview",
+  sampleNote: "A short sample cut from your video, encoded with the same settings — not the final file. The download below is the full, byte-checked video.",
+  downloadMp4: "Download MP4",
+  downloadHint: "Measured and confirmed before this button appears.",
+  resultUnreachable: "This limit is not reachable at watchable quality for a video this long. Raise the target, remove the audio track, or pick a lower resolution.",
+  resultOverBytes: "The finished file is over your limit by {mb} MB. Raise the target a little and compress again.",
+
+  // Errors
+  errorEmpty: "Choose an MP4 to compress.",
+  errorLimit: "The target file size must be greater than 0.",
+  errorType: "This tool compresses MP4 files. Some phones save MOV and some apps produce MKV or WebM — re-export as MP4 in the app that made the recording, then compress.",
+  errorLoad: "The file could not be read. If it plays in another player but fails here, describe it through the contact page.",
+  errorEncode: "Encoding stopped part-way. Your file is still chosen — check the settings and try again.",
+  errorTooLarge: "This file is over the free limit of {limit}. The tool keeps to one full file at a time while payments are closed.",
+  errorBrowser: "This browser can't run the compressor: it lacks WebCodecs video encoding. A current Chrome, Edge, Firefox or Safari will work.",
+  retry: "Try again",
+  removeFile: "Remove file",
+
+  // Privacy + samples
+  privacyNote: "Runs entirely in your browser — your video is never uploaded.",
+  trySample: "Try a sample clip",
+  trySampleNote: "A small sample video stored on this site, so you can see the full loop without your own file.",
+  sampleCredit: "Sample: “Big Buck Bunny” © Blender Foundation · bigbuckbunny.org · CC BY 3.0.",
+  sampleError: "The sample clip could not load — check your connection and try again.",
+  sampleBadge: "Sample",
+  beforeWord: "Original",
+  resultWord: "Compressed result",
+  tryItLabel: "Load this sample in the tool",
+  emptyOutput: "The receipt lands here after your first compression.",
+  estimatePlan: "At {limit} MB the picture gets ≈{kbps} kbps at {height}p; audio: {audio}. Projected size {size}.",
+  estimateFits: "Your file ({size}) already fits under {limit} MB — it will be repacked to a clean, web-optimized MP4 without re-encoding.",
+  errorEngine: "The compressor’s engine failed to load — check your connection and reload the page.",
+  stop: "Stop",
+  stoppedNote: "Stopped. Your file is still chosen — adjust the settings and run it again.",
+  receiptExact: "Exact: {bytes}",
+  unitMb: "MB",
+  lastChecked: "Last checked {date}",
+
+  // Closing action
+  closingCta: "Compress another video now",
+
+  // Pricing (free-first launch: no checkout exists yet)
+  planComingSoon: "Coming soon",
+  pricingSoonNote: "Payments are not open on this site yet. The paid plans below describe what is coming — sign-in and card checkout arrive with them. Until then, the free tool does one full file at a time, exactly as described.",
+
+  // Contact form
+  formEmail: "Your email",
+  formEmailPh: "you@example.com",
+  formMessage: "What happened?",
+  formMessagePh: "What you tried, what you expected, what you saw. File details help.",
+  formSend: "Send message",
+  formSending: "Sending…",
+  formThanks: "Thanks — your message reached us. We reply by email, usually within a couple of days.",
+  formError: "The message could not be sent. Check your connection and try again.",
+  formEmailBad: "That email address does not look valid — check it and send again.",
+
+  // Pricing page
+  planPeriodMonth: "Monthly",
+  planPeriodYear: "Yearly",
+  planPeriodLegend: "Billing period",
+  planPerMonth: "/ month",
+  planPerYear: "/ year",
+  planTermsMonth: "Billed monthly. Cancel anytime.",
+  planTermsYear: "{monthly} a month, billed {yearly} yearly — 2 months free.",
+  planFeatFile: "Compress files up to {size}",
+  planFeatBatch: "{count} files in one batch",
+  planFeatPresets: "Save up to 20 settings presets",
+  faqTitle: "Common questions",
+
+  // Inner pages
+  docKicker: "Legal",
+  formTitle: "Write to us",
+  closingToTool: "Compress a video now",
+
+  // About page: the pipeline figure
+  flowTitle: "How a compressed file is made — five steps, all on your device",
+  flowChoose: "Choose a file",
+  flowLimit: "Set the size limit",
+  flowEncode: "Encoded on-device",
+  flowVerify: "Size check",
+  flowDownload: "Download the MP4",
 } satisfies Record<string, string>;
 
 export type UiStringKey = keyof typeof primary;
@@ -38,7 +158,7 @@ export function uiStringsFor(language: string): UiStrings {
   return { ...primary, ...own } as UiStrings;
 }
 
-/** Fill "{name}" slots: formatMessage(t.toolErrorTooLarge, { limit: "50 MB" }). */
+/** Fill "{name}" slots: formatMessage(t.errorTooLarge, { limit: "2 GB" }). */
 export function formatMessage(template: string, values: Record<string, string | number>): string {
   return template.replace(/\{(\w+)\}/g, (slot, name: string) => (name in values ? String(values[name]) : slot));
 }

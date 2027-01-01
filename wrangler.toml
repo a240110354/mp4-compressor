@@ -12,6 +12,12 @@ run_worker_first = true
 # not an empty body (Mashup Maker's blank 404, 2026-11-24).
 not_found_handling = "404-page"
 
+
+[[d1_databases]]
+binding = "DB"
+database_name = "mp4-compressor-dev-local"
+database_id = "00000000-0000-0000-0000-000000000000"
+
 [observability]
 enabled = true
 
@@ -21,6 +27,8 @@ binding = "CF_VERSION_METADATA"
 [vars]
 NEXT_PUBLIC_SITE_URL = "https://prj-bb864e04-a94-mp4-compressor.shipsite-preview.dev"
 SHIPSITE_ENVIRONMENT = "production"
+SHIPSITE_PROJECT_ID = "prj_bb864e04-a94"
+PAYMENT_PROVIDER = "waffo"
 
 [env.preview]
 name = "mp4-compressor-preview"
@@ -41,6 +49,7 @@ binding = "CF_VERSION_METADATA"
 [env.preview.vars]
 NEXT_PUBLIC_SITE_URL = "https://prj-bb864e04-a94-mp4-compressor.shipsite-preview.dev"
 SHIPSITE_ENVIRONMENT = "preview"
+SHIPSITE_PROJECT_ID = "prj_bb864e04-a94"
 
 [env.production]
 name = "mp4-compressor"
@@ -61,3 +70,5 @@ binding = "CF_VERSION_METADATA"
 [env.production.vars]
 NEXT_PUBLIC_SITE_URL = "https://prj-bb864e04-a94-mp4-compressor.shipsite-preview.dev"
 SHIPSITE_ENVIRONMENT = "production"
+SHIPSITE_PROJECT_ID = "prj_bb864e04-a94"
+PAYMENT_PROVIDER = "waffo"

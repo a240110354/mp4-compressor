@@ -3,51 +3,12 @@
   "description": "Plans for compressing bigger MP4 batches: Pro from $5 a month, Studio from $15. Cancel anytime. The browser compressor stays free.",
   "h1": "MP4 Compressor pricing",
   "heroText": "The compressor on the home page is free to use in your browser. The plans are for people who compress bigger files or whole batches at once: larger single files, more files per job, and saved settings you can reuse. [Compress a video now](/)",
-  "ctas": [
-    {
-      "label": "Get Pro",
-      "href": "/pricing/",
-      "primary": true,
-      "action": "checkout",
-      "product": "pro",
-      "provider": "stripe"
-    },
-    {
-      "label": "Get Pro yearly",
-      "href": "/pricing/",
-      "primary": false,
-      "action": "checkout",
-      "product": "pro_yearly",
-      "provider": "stripe"
-    },
-    {
-      "label": "Get Studio",
-      "href": "/pricing/",
-      "primary": false,
-      "action": "checkout",
-      "product": "studio",
-      "provider": "stripe"
-    },
-    {
-      "label": "Get Studio yearly",
-      "href": "/pricing/",
-      "primary": false,
-      "action": "checkout",
-      "product": "studio_yearly",
-      "provider": "stripe"
-    },
-    {
-      "label": "Sign in",
-      "href": "/account/",
-      "primary": false,
-      "action": "google_login"
-    }
-  ],
+  "ctas": [],
   "sections": [
     {
       "id": "plans",
       "title": "Plans",
-      "body": "One paid tier, billed monthly or yearly. The yearly price works out cheaper per month.",
+      "body": "Two paid tiers, Pro and Studio, each billed monthly or yearly. The yearly price works out cheaper per month.",
       "items": [
         {
           "title": "Pro",
@@ -74,6 +35,7 @@
       "table": {
         "caption": "Pro and Studio side by side",
         "columns": [
+          "",
           "Pro",
           "Studio"
         ],
@@ -81,7 +43,8 @@
           {
             "cells": [
               "Files per batch",
-              "10"
+              "10",
+              "50"
             ],
             "status": "working",
             "recordKey": "plan-batch"
@@ -89,7 +52,8 @@
           {
             "cells": [
               "Largest single file",
-              "4096 MB"
+              "4096 MB",
+              "8192 MB"
             ],
             "status": "working",
             "recordKey": "plan-maxfile"
