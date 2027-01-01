@@ -6,6 +6,7 @@
 // page instead of raw JSON, with the same status code either way.
 import { json } from "./api.mjs";
 import { handleContact } from "./contact.mjs";
+import { handleEvents } from "./events.mjs";
 import { handlePay } from "./pay.mjs";
 import { handlePresets, handleHistory } from "./account.mjs";
 import { handleShipsiteAuth } from "../lib/shipsite-auth.mjs";
@@ -94,6 +95,10 @@ export async function handleApi(request, env, ctx) {
     const data = await response.json().catch(() => ({ ok: false }));
     return respond(request, data, response.status);
   }
+
+  // The measurement kit's single intake. Before the fallthrough: a page's
+  // fire-and-forget event must never come back as the site's 404 page.
+  if (pathname === "/api/_site/events") return handleEvents(request, env, ctx);
 
   return respond(request, { error: "not_found" }, 404);
 }

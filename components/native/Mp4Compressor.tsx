@@ -27,6 +27,7 @@ import {
   type VideoMeta,
 } from "../../lib/mp4/engine";
 import { formatMessage, type UiStrings } from "../../lib/ui-strings";
+import { track } from "../../lib/shipsite-events";
 import { SAMPLE_OUTPUT, SAMPLE_RESULT, SAMPLE_SOURCE } from "../../lib/mp4/sample";
 
 type Phase = "empty" | "probing" | "ready" | "working" | "result" | "error";
@@ -108,6 +109,13 @@ export default function Mp4Compressor({ strings }: { strings: UiStrings }) {
   const limitValue = Number(limitMb);
   const limitValid = Number.isFinite(limitValue) && limitValue > 0;
   const canRun = Boolean(file);
+
+  // One measurement helper (lib/shipsite-events.ts) reports each event only
+  // when it happens. A failed task keeps the same short code the page shows.
+  const failWith = (code: string) => {
+    setErrorCode(code);
+    track("task_failed", { reason: code });
+  };
   const dataState =
     phase === "result"
       ? "result"
@@ -138,9 +146,10 @@ export default function Mp4Compressor({ strings }: { strings: UiStrings }) {
       if (runIdRef.current !== myRun) return;
       setMeta(probed);
       setPhase("ready");
+      track("input_valid", { bytes: chosen.size });
     } catch (probeError) {
       if (runIdRef.current !== myRun) return;
-      setErrorCode(
+      failWith(
         probeError instanceof UnsupportedFileError
           ? "type"
           : probeError instanceof EngineLoadError
@@ -155,7 +164,7 @@ export default function Mp4Compressor({ strings }: { strings: UiStrings }) {
     if (!file || !meta) return;
     const currentPlan = planBudget(meta, { limitMb: Number(limitMb), resolution, keepAudio });
     if (!currentPlan.reachable) {
-      setErrorCode("unreachable");
+      failWith("unreachable");
       setPhase("error");
       return;
     }
@@ -196,7 +205,7 @@ export default function Mp4Compressor({ strings }: { strings: UiStrings }) {
       const limitBytes = Number(limitMb) * 1024 * 1024;
       if (outcome.bytes > limitBytes) {
         setOverMb(Math.round(((outcome.bytes - limitBytes) / 1_000_000) * 10) / 10);
-        setErrorCode("over");
+        failWith("over");
         setPhase(hadResult && keepOld ? "result" : "error");
         return;
       }
@@ -224,7 +233,8 @@ export default function Mp4Compressor({ strings }: { strings: UiStrings }) {
         setPhase(resultRef.current ? "result" : "ready");
         return;
       }
-      setErrorCode(runError instanceof EngineLoadError ? "engine" : "encode");
+      const runCode = runError instanceof EngineLoadError ? "engine" : "encode";
+      failWith(runCode);
       setPhase(hadResult && keepOld ? "result" : "error");
     }
   };
@@ -249,15 +259,17 @@ export default function Mp4Compressor({ strings }: { strings: UiStrings }) {
       return;
     }
     if (!limitValid) {
-      setErrorCode("limit");
+      failWith("limit");
       setPhase("error");
       return;
     }
     if (typeof window !== "undefined" && !("VideoEncoder" in window)) {
-      setErrorCode("browser");
+      failWith("browser");
       setPhase("error");
       return;
     }
+    // The visitor pressed Compress with a valid target size: one event.
+    track("limit_confirmed", { limit: Number(limitMb) });
     void startRun(false);
   };
 
@@ -307,7 +319,7 @@ export default function Mp4Compressor({ strings }: { strings: UiStrings }) {
       if (SAMPLE_RESULT) setLimitMb(SAMPLE_RESULT.limitMb);
       await loadFile(new File([blob], "big-buck-bunny-sample.mp4", { type: "video/mp4" }));
     } catch {
-      setErrorCode("sample");
+      failWith("sample");
       setPhase("error");
     }
   };
