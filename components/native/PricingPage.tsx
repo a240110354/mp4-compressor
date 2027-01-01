@@ -1,5 +1,5 @@
 // Pricing: the period switch and the plan cards first — one Pro card and one
-// Studio card per billing period, the shared plan never rendered twice —
+// Studio card across both billing periods, the shared plan never rendered twice —
 // then the two-number comparison beside its prose with the checked date, the
 // plan questions, and one closing action back to the compressor. Checkout is
 // not live, so no card shows a buy control: each carries the Coming soon
@@ -20,18 +20,8 @@ import { formatMessage, uiStringsFor, type UiStrings } from "../../lib/ui-string
 
 type PageProps = { route: Route; content: PageContent; config: SiteConfig };
 
-/** The tiers' numbers are the pricing contract's; the words come from the
- *  string table so every surface (cards, comparison, /api/pay/plan) states
- *  them identically. Pro is the recommended tier. */
-const PRO_LIMITS = { size: "4096 MB", batch: "10" };
-const STUDIO_LIMITS = { size: "8192 MB", batch: "50" };
-
-function features(t: UiStrings, limits: { size: string; batch: string }): string[] {
-  return [
-    formatMessage(t.planFeatFile, { size: limits.size }),
-    formatMessage(t.planFeatBatch, { count: limits.batch }),
-    t.planFeatPresets,
-  ];
+function byPeriod(month: string, year: string) {
+  return <><span data-period="month">{month}</span><span data-period="year">{year}</span></>;
 }
 
 function tableAside(table: PageTable, t: UiStrings) {
@@ -89,43 +79,20 @@ export default function PricingPage({ route, content, config }: PageProps) {
           >
             <PlanCard
               name="Pro"
-              price="$5"
-              period={t.planPerMonth}
-              terms={t.planTermsMonth}
-              features={features(t, PRO_LIMITS)}
-              billing="month"
+              price={byPeriod("$5", "$50")}
+              period={byPeriod(t.planPerMonth, t.planPerYear)}
+              terms={byPeriod(t.planTermsMonth, formatMessage(t.planTermsYear, { monthly: "$4.17", yearly: "$50" }))}
+              features={[formatMessage(t.planFeatFile, { size: "4096 MB" }), formatMessage(t.planFeatBatch, { count: "10" }), t.planFeatPresets]}
               featured
             >
               <p className="ss-plan-cta-note">{t.planComingSoon}</p>
             </PlanCard>
             <PlanCard
               name="Studio"
-              price="$15"
-              period={t.planPerMonth}
-              terms={t.planTermsMonth}
-              features={features(t, STUDIO_LIMITS)}
-              billing="month"
-            >
-              <p className="ss-plan-cta-note">{t.planComingSoon}</p>
-            </PlanCard>
-            <PlanCard
-              name="Pro"
-              price="$50"
-              period={t.planPerYear}
-              terms={formatMessage(t.planTermsYear, { monthly: "$4.17", yearly: "$50" })}
-              features={features(t, PRO_LIMITS)}
-              billing="year"
-              featured
-            >
-              <p className="ss-plan-cta-note">{t.planComingSoon}</p>
-            </PlanCard>
-            <PlanCard
-              name="Studio"
-              price="$150"
-              period={t.planPerYear}
-              terms={formatMessage(t.planTermsYear, { monthly: "$12.50", yearly: "$150" })}
-              features={features(t, STUDIO_LIMITS)}
-              billing="year"
+              price={byPeriod("$15", "$150")}
+              period={byPeriod(t.planPerMonth, t.planPerYear)}
+              terms={byPeriod(t.planTermsMonth, formatMessage(t.planTermsYear, { monthly: "$12.50", yearly: "$150" }))}
+              features={[formatMessage(t.planFeatFile, { size: "8192 MB" }), formatMessage(t.planFeatBatch, { count: "50" }), t.planStudioPresets]}
             >
               <p className="ss-plan-cta-note">{t.planComingSoon}</p>
             </PlanCard>

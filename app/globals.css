@@ -235,7 +235,10 @@ h1, h2, h3, h4 {
   font-size: 0.9rem;
   margin-top: 4px;
 }
-.hx-drop-browse {
+button.hx-drop-browse {
+  border: none;
+  cursor: pointer;
+  font: inherit;
   display: inline-block;
   margin-top: 12px;
   background: var(--accent);
@@ -391,6 +394,9 @@ h1, h2, h3, h4 {
   font-size: 1.02rem;
   text-decoration: none;
   cursor: pointer;
+}
+.hx-inputs .capability-actions button.primary {
+  flex-grow: 1;
 }
 .capability-actions button.primary:hover,
 .hx-btn:hover {
@@ -937,9 +943,9 @@ h1, h2, h3, h4 {
 .ss-kicker { margin: 0 0 var(--space-2xs, 6px); font-size: var(--step--2, 0.75rem); font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--accent); }
 .ss-doc-date { margin: var(--space-s, 12px) 0 0; font-size: var(--step--1, 0.875rem); color: var(--muted, #4c5560); }
 .ss-callout { margin: 0 0 var(--space-l, 24px); padding: var(--space-m, 16px) var(--space-l, 24px); border: 1px solid color-mix(in oklab, var(--accent) 35%, transparent); border-radius: var(--radius-m, 12px); background: var(--accent-soft); font-size: var(--step-0, 1rem); }
-/* The period switch: show only the cards whose billing matches the checked period. */
-.ss-plans-wrap:has(input[name="ss-billing"][value="month"]:checked) .ss-plan[data-billing="year"] { display: none; }
-.ss-plans-wrap:has(input[name="ss-billing"][value="year"]:checked) .ss-plan[data-billing="month"] { display: none; }
+/* The period switch: show only the prices and terms whose billing matches the checked period. */
+.ss-plans-wrap:has(input[name="ss-billing"][value="month"]:checked) .ss-plan [data-period="year"] { display: none; }
+.ss-plans-wrap:has(input[name="ss-billing"][value="year"]:checked) .ss-plan [data-period="month"] { display: none; }
 .ss-form-send { margin-block-start: var(--space-m, 16px); }
 .ss-flow-fig { margin: 0; }
 .ss-flow-fig svg { display: block; inline-size: 100%; height: auto; }

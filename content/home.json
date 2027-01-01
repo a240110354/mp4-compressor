@@ -60,7 +60,7 @@
       "items": [
         {
           "title": "Bytes, MB and MiB",
-          "body": "A byte is the unit every file size is measured in; a megabyte is a million of them, and a mebibyte (MiB) is 1,048,576. Upload forms and chat apps usually say MB, so the tool works in MB and shows the exact byte count underneath, where there is no ambiguity. When a limit is tight, the difference between the two definitions is up to 4.9% — enough to push an apparent fit over the edge."
+          "body": "A byte is the unit every file size is measured in; a megabyte is a million of them, and a mebibyte (MiB) is 1,048,576. Upload forms and chat apps usually say MB, so the tool works in MB. When a limit is tight, the difference between the two definitions is up to 4.9% — enough to push an apparent fit over the edge."
         },
         {
           "title": "Resolution",

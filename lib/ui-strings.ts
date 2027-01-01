@@ -125,6 +125,7 @@ const primary = {
   planTermsYear: "{monthly} a month, billed {yearly} yearly — 2 months free.",
   planFeatFile: "Compress files up to {size}",
   planFeatBatch: "{count} files in one batch",
+  planStudioPresets: "Every preset you save, kept for good",
   planFeatPresets: "Save up to 20 settings presets",
   faqTitle: "Common questions",
 

@@ -435,7 +435,10 @@ export default function Mp4Compressor({ strings }: { strings: UiStrings }) {
             </svg>
           </span>
           <span className="hx-drop-title">{t.dropHere}</span>
-          <span className="hx-drop-browse">{t.browse}</span>
+          <button type="button" className="hx-drop-browse" onClick={(event) => {
+            event.preventDefault();
+            fileInputRef.current?.click();
+          }}>{t.browse}</button>
           <span className="hx-drop-note">{t.fileNote}</span>
         </label>
       )}
@@ -449,9 +452,6 @@ export default function Mp4Compressor({ strings }: { strings: UiStrings }) {
         >
           {t.trySample}
         </button>
-        <span className="hx-sample-note">
-          {t.trySampleNote}
-        </span>
       </div>
       <div className="hx-fields">
         <div className="hx-field">
@@ -680,6 +680,7 @@ export default function Mp4Compressor({ strings }: { strings: UiStrings }) {
         {inputArea}
         {outputArea}
       </section>
+      <p className="hx-sample-note">{t.trySampleNote}</p>
       <SampleBlock strings={t} busy={Boolean(file)} onTry={() => void loadSample()} />
     </>
   );
