@@ -23,7 +23,7 @@ const primary = {
   // Tool inputs
   chooseFile: "Choose an MP4",
   dropHere: "Drag an MP4 here, or",
-  browse: "browse your files",
+  browse: "Choose file",
   fileNote: "MP4 only · compressed on your device · nothing is uploaded",
   limitLabel: "Target file size (MB)",
   limitHint: "The tool aims just under it and reports the exact bytes.",
@@ -36,7 +36,7 @@ const primary = {
   audioKeep: "Keep audio (128 kbps)",
   audioDrop: "Remove audio",
   compress: "Compress",
-  notReadyHint: "Choose an MP4 to start. The button begins once a file is in.",
+  notReadyHint: "Choose an MP4 to start.",
   missingLimit: "Type a target file size greater than 0.",
 
   // Working states
@@ -79,7 +79,7 @@ const primary = {
   // Privacy + samples
   privacyNote: "Runs entirely in your browser — your video is never uploaded.",
   trySample: "Try a sample clip",
-  trySampleNote: "A small sample video stored on this site, so you can see the full loop without your own file.",
+  trySampleNote: "Sample clip stored on this site — run it to see the whole loop.",
   sampleCredit: "Sample: “Big Buck Bunny” © Blender Foundation · bigbuckbunny.org · CC BY 3.0.",
   sampleError: "The sample clip could not load — check your connection and try again.",
   sampleBadge: "Sample",
@@ -95,6 +95,7 @@ const primary = {
   receiptExact: "Exact: {bytes}",
   unitMb: "MB",
   lastChecked: "Last checked {date}",
+  lastUpdated: "Last updated {date}",
 
   // Closing action
   closingCta: "Compress another video now",

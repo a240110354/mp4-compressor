@@ -6,642 +6,369 @@
   "language": "en",
   "locales": [],
   "routes": [
-  {
-    "path": "/",
-    "contentKey": "home",
-    "title": "MP4 Compressor – Compress to a File Size Limit",
-    "description": "Set a size limit, preview the trade-offs, and download a playable MP4 checked against your byte limit. Free compression runs on your device.",
-    "index": true,
-    "canonical": "/",
-    "navLabel": "Compress",
-    "role": "home",
-    "routeArchetype": "home_tool",
-    "indexPolicy": "index",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/",
-    "coverageMode": "direct_screen",
-    "representativeScreenId": null,
-    "designIrHash": "2b50051726ca4b9dba6eb26f4ddc96e54d12a6c5f168cb7e627628c2b1a12d69",
-    "requiredStates": [
-      "empty",
-      "selected_or_uploaded",
-      "processing",
-      "success",
-      "validation_error",
-      "runtime_error",
-      "reset"
-    ],
-    "requiredActions": [
-      "select_or_upload",
-      "preview_source",
-      "start_or_confirm_processing",
-      "preview_result",
-      "download",
-      "replace_or_reset"
-    ],
-    "copyContractRef": "copy:40d7cc5d8776ed8a168f14800b9de4f53057b6ac556c4aacb8af18ec7702d0d5",
-    "verdict": "not_applicable",
-    "lastModified": "2027-01-01"
-  },
-  {
-    "path": "/pricing/",
-    "contentKey": "pricing",
-    "title": "Pricing | MP4 Compressor",
-    "description": "Plans for compressing bigger MP4 batches: Pro from $5 a month, Studio from $15. Cancel anytime. The browser compressor stays free.",
-    "index": true,
-    "canonical": "/pricing/",
-    "navLabel": "Pricing",
-    "role": "pricing",
-    "routeArchetype": "pricing",
-    "indexPolicy": "index",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/pricing/",
-    "coverageMode": "direct_screen",
-    "representativeScreenId": null,
-    "designIrHash": "0e735e42bd24491bc27a12602ef1ad6cb9607a2a913c1a4a908a42671a2bd078",
-    "requiredStates": [
-      "plans_ready",
-      "checkout_unavailable_or_removed"
-    ],
-    "requiredActions": [
-      "inspect_plan_limits",
-      "select_plan_or_contact"
-    ],
-    "copyContractRef": "copy:60274af3ae3122e421328900f5d6c64415b041fb573256fac3a90086a92ee90d",
-    "verdict": "not_applicable",
-    "lastModified": "2027-01-01"
-  },
-  {
-    "path": "/about/",
-    "contentKey": "about",
-    "title": "About MP4 Compressor",
-    "description": "Who runs MP4 Compressor, how the browser compressor works, and what it does not do.",
-    "index": false,
-    "canonical": "/about/",
-    "navLabel": "About",
-    "role": "about",
-    "routeArchetype": "article_guide",
-    "indexPolicy": "noindex",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/about/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "52825ac02b77d6da8d58c0d6361a530b04be7b3dc80ce002de7f29653429b40b",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_context",
-      "follow_contextual_cta"
-    ],
-    "copyContractRef": "copy:ae1e4fdd216a4337f418a5be8e1538abb25734ac2f31f2112b4291543d4520a7",
-    "verdict": "not_applicable",
-    "lastModified": "2027-01-01"
-  },
-  {
-    "path": "/contact/",
-    "contentKey": "contact",
-    "title": "Contact Support | MP4 Compressor",
-    "description": "Write to MP4 Compressor: a result that looks wrong, a billing question, or a privacy request.",
-    "index": false,
-    "canonical": "/contact/",
-    "navLabel": "Contact support",
-    "role": "contact",
-    "routeArchetype": "article_guide",
-    "indexPolicy": "noindex",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/contact/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "c202dd17abd2499cd1b8002fdf2620767d6c7a22b46076a16bb16e5e66b8942e",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_context",
-      "follow_contextual_cta"
-    ],
-    "copyContractRef": "copy:e87d04f967666b3b63a4e380754215ed73dd2a63840c4fdc4a173efc199e28bf",
-    "verdict": "not_applicable",
-    "lastModified": "2027-01-01"
-  },
-  {
-    "path": "/privacy/",
-    "contentKey": "privacy",
-    "title": "Privacy Policy | MP4 Compressor",
-    "description": "MP4 Compressor processes videos locally in your browser. What is stored, what is not, and how to ask for deletion.",
-    "index": false,
-    "canonical": "/privacy/",
-    "navLabel": "Privacy policy",
-    "role": "legal",
-    "routeArchetype": "legal",
-    "indexPolicy": "noindex",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/privacy/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "f67a7752bad8975b494ea3d1972533db4fd244e5960f0ab1c54266e85e782eb9",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:279fabec86b6d6213665aac8a61ad3d533c67303b8b20773c72a5757705efaf5",
-    "verdict": "not_applicable",
-    "lastModified": "2027-01-01"
-  },
-  {
-    "path": "/terms/",
-    "contentKey": "terms",
-    "title": "Terms of Service | MP4 Compressor",
-    "description": "The terms for using MP4 Compressor: the free tool, paid plans, acceptable use and liability.",
-    "index": false,
-    "canonical": "/terms/",
-    "navLabel": "Terms of service",
-    "role": "legal",
-    "routeArchetype": "legal",
-    "indexPolicy": "noindex",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/terms/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "0b2360ba18902d4fe037696402cab1a932658c3fe622faa58f036ace2087f0da",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:31a05a8b5da40b4a6f93fe2376a487107b8c77dc3e8d01dcf26e8bfcf9c4596a",
-    "verdict": "not_applicable",
-    "lastModified": "2027-01-01"
-  },
-  {
-    "path": "/refunds/",
-    "contentKey": "refunds",
-    "title": "Refunds and Cancellation | MP4 Compressor",
-    "description": "How to cancel an MP4 Compressor plan, when renewal stops, and how refund requests are handled.",
-    "index": false,
-    "canonical": "/refunds/",
-    "navLabel": "Refunds and cancellation",
-    "role": "legal",
-    "routeArchetype": "legal",
-    "indexPolicy": "noindex",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/refunds/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "cb5941f0981e181acb6b926b55ac06880cfeb3914c61249571364e8d77cf63ef",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:500fc1958519ee6030c41d0e6427a61b23e19bb1b0be65f312da3a8e8e3ff620",
-    "verdict": "not_applicable",
-    "lastModified": "2027-01-01"
-  },
-  {
-    "path": "/cookies/",
-    "contentKey": "cookies",
-    "title": "MP4 Compressor Cookie Policy",
-    "description": "MP4 Compressor uses only the cookies sign-in and checkout need. No advertising or tracking cookies, and how to clear them.",
-    "index": false,
-    "canonical": "/cookies/",
-    "navLabel": "MP4 Compressor Cookie Policy",
-    "routeArchetype": "legal",
-    "indexPolicy": "noindex",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/cookies/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "2a92aa5ffdcd06db14b639ea90e1e9b841d4beb013ef7612e9a5d12f98d20219",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:ecc8c6652722d51f2867d4451b116645bd0264447aafe3047fb58d4cef88d5a6",
-    "verdict": "not_applicable",
-    "lastModified": "2027-01-01"
-  },
-  {
-    "path": "/refund/",
-    "contentKey": "refund",
-    "title": "MP4 Compressor Refund Policy",
-    "description": "How to ask for a refund on a Pro or Studio plan: who qualifies, how to request it and when the money is back.",
-    "index": false,
-    "canonical": "/refund/",
-    "navLabel": "MP4 Compressor Refund Policy",
-    "routeArchetype": "legal",
-    "indexPolicy": "noindex",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/refund/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "fbbd4dc66fbd93618290cd02eddedad8e07510ab4979b5c6b842240d2a1ae46e",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:9cfb180ef2b2a70fcf87566defc15e9a880ac082026d26a90983a47142313a54",
-    "verdict": "not_applicable",
-    "lastModified": "2027-01-01"
-  }
-],
+    {
+      "path": "/",
+      "contentKey": "home",
+      "title": "MP4 Compressor – Compress to a File Size Limit",
+      "description": "Set a size limit, preview the trade-offs, and download a playable MP4 checked against your byte limit. Free compression runs on your device.",
+      "index": true,
+      "canonical": "/",
+      "navLabel": "Compress",
+      "role": "home",
+      "routeArchetype": "home_tool",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/",
+      "coverageMode": "direct_screen",
+      "representativeScreenId": null,
+      "designIrHash": "2b50051726ca4b9dba6eb26f4ddc96e54d12a6c5f168cb7e627628c2b1a12d69",
+      "requiredStates": [
+        "empty",
+        "selected_or_uploaded",
+        "processing",
+        "success",
+        "validation_error",
+        "runtime_error",
+        "reset"
+      ],
+      "requiredActions": [
+        "select_or_upload",
+        "preview_source",
+        "start_or_confirm_processing",
+        "preview_result",
+        "download",
+        "replace_or_reset"
+      ],
+      "copyContractRef": "copy:40d7cc5d8776ed8a168f14800b9de4f53057b6ac556c4aacb8af18ec7702d0d5",
+      "verdict": "not_applicable",
+      "lastModified": "2027-01-01"
+    },
+    {
+      "path": "/pricing/",
+      "contentKey": "pricing",
+      "title": "Pricing | MP4 Compressor",
+      "description": "Plans for compressing bigger MP4 batches: Pro from $5 a month, Studio from $15. Cancel anytime. The browser compressor stays free.",
+      "index": true,
+      "canonical": "/pricing/",
+      "navLabel": "Pricing",
+      "role": "pricing",
+      "routeArchetype": "pricing",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/pricing/",
+      "coverageMode": "direct_screen",
+      "representativeScreenId": null,
+      "designIrHash": "0e735e42bd24491bc27a12602ef1ad6cb9607a2a913c1a4a908a42671a2bd078",
+      "requiredStates": [
+        "plans_ready",
+        "checkout_unavailable_or_removed"
+      ],
+      "requiredActions": [
+        "inspect_plan_limits",
+        "select_plan_or_contact"
+      ],
+      "copyContractRef": "copy:60274af3ae3122e421328900f5d6c64415b041fb573256fac3a90086a92ee90d",
+      "verdict": "not_applicable",
+      "lastModified": "2027-01-01"
+    },
+    {
+      "path": "/about/",
+      "contentKey": "about",
+      "title": "About MP4 Compressor",
+      "description": "Who runs MP4 Compressor, how the browser compressor works, and what it does not do.",
+      "index": false,
+      "canonical": "/about/",
+      "navLabel": "About",
+      "role": "about",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "noindex",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/about/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "52825ac02b77d6da8d58c0d6361a530b04be7b3dc80ce002de7f29653429b40b",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:ae1e4fdd216a4337f418a5be8e1538abb25734ac2f31f2112b4291543d4520a7",
+      "verdict": "not_applicable",
+      "lastModified": "2027-01-01"
+    },
+    {
+      "path": "/contact/",
+      "contentKey": "contact",
+      "title": "Contact Support | MP4 Compressor",
+      "description": "Write to MP4 Compressor: a result that looks wrong, a billing question, or a privacy request.",
+      "index": false,
+      "canonical": "/contact/",
+      "navLabel": "Contact support",
+      "role": "contact",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "noindex",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/contact/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "c202dd17abd2499cd1b8002fdf2620767d6c7a22b46076a16bb16e5e66b8942e",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:e87d04f967666b3b63a4e380754215ed73dd2a63840c4fdc4a173efc199e28bf",
+      "verdict": "not_applicable",
+      "lastModified": "2027-01-01"
+    },
+    {
+      "path": "/privacy/",
+      "contentKey": "privacy",
+      "title": "Privacy Policy | MP4 Compressor",
+      "description": "MP4 Compressor processes videos locally in your browser. What is stored, what is not, and how to ask for deletion.",
+      "index": false,
+      "canonical": "/privacy/",
+      "navLabel": "Privacy policy",
+      "role": "legal",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/privacy/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "f67a7752bad8975b494ea3d1972533db4fd244e5960f0ab1c54266e85e782eb9",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:279fabec86b6d6213665aac8a61ad3d533c67303b8b20773c72a5757705efaf5",
+      "verdict": "not_applicable",
+      "lastModified": "2027-01-01"
+    },
+    {
+      "path": "/terms/",
+      "contentKey": "terms",
+      "title": "Terms of Service | MP4 Compressor",
+      "description": "The terms for using MP4 Compressor: the free tool, paid plans, acceptable use and liability.",
+      "index": false,
+      "canonical": "/terms/",
+      "navLabel": "Terms of service",
+      "role": "legal",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/terms/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "0b2360ba18902d4fe037696402cab1a932658c3fe622faa58f036ace2087f0da",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:31a05a8b5da40b4a6f93fe2376a487107b8c77dc3e8d01dcf26e8bfcf9c4596a",
+      "verdict": "not_applicable",
+      "lastModified": "2027-01-01"
+    },
+    {
+      "path": "/refunds/",
+      "contentKey": "refunds",
+      "title": "Refunds and Cancellation | MP4 Compressor",
+      "description": "How to cancel an MP4 Compressor plan, when renewal stops, and how refund requests are handled.",
+      "index": false,
+      "canonical": "/refunds/",
+      "navLabel": "Refunds and cancellation",
+      "role": "legal",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/refunds/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "cb5941f0981e181acb6b926b55ac06880cfeb3914c61249571364e8d77cf63ef",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:500fc1958519ee6030c41d0e6427a61b23e19bb1b0be65f312da3a8e8e3ff620",
+      "verdict": "not_applicable",
+      "lastModified": "2027-01-01"
+    },
+    {
+      "path": "/cookies/",
+      "contentKey": "cookies",
+      "title": "MP4 Compressor Cookie Policy",
+      "description": "MP4 Compressor uses only the cookies sign-in and checkout need. No advertising or tracking cookies, and how to clear them.",
+      "index": false,
+      "canonical": "/cookies/",
+      "navLabel": "MP4 Compressor Cookie Policy",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/cookies/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "2a92aa5ffdcd06db14b639ea90e1e9b841d4beb013ef7612e9a5d12f98d20219",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:ecc8c6652722d51f2867d4451b116645bd0264447aafe3047fb58d4cef88d5a6",
+      "verdict": "not_applicable",
+      "lastModified": "2027-01-01"
+    },
+    {
+      "path": "/refund/",
+      "contentKey": "refund",
+      "title": "MP4 Compressor Refund Policy",
+      "description": "How to ask for a refund on a Pro or Studio plan: who qualifies, how to request it and when the money is back.",
+      "index": false,
+      "canonical": "/refund/",
+      "navLabel": "MP4 Compressor Refund Policy",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/refund/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "fbbd4dc66fbd93618290cd02eddedad8e07510ab4979b5c6b842240d2a1ae46e",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:9cfb180ef2b2a70fcf87566defc15e9a880ac082026d26a90983a47142313a54",
+      "verdict": "not_applicable",
+      "lastModified": "2027-01-01"
+    }
+  ],
   "nav": [
-  {
-    "label": "Compress",
-    "href": "/"
-  },
-  {
-    "label": "Pricing",
-    "href": "/pricing/"
-  }
-],
+    {
+      "label": "Compress",
+      "href": "/"
+    },
+    {
+      "label": "Pricing",
+      "href": "/pricing/"
+    }
+  ],
   "navGroups": [],
   "navMore": [],
   "design": {
-  "background": "#eef2f6",
-  "surface": "#ffffff",
-  "text": "#16232c",
-  "accent": "#14587f",
-  "font": "system-ui, sans-serif"
-},
-  "visual": {
-  "layoutArchetype": "A workbench: one full-width tool deck owns the fold, and eve",
-  "navigationModel": "One header row: mark and wordmark left, Compress / Pricing /",
-  "heroComposition": "One compact title line only, then the tool deck; no sentence",
-  "radiusFamily": "12px on the deck, cards and figures; 8px on controls and inn",
-  "buttonGeometry": "Filled flat rectangles 48px tall, 8px radius; ink-blue fill",
-  "surfaceTreatment": "White fills one tone step above the slate ground; no shadows",
-  "backgroundTexture": "None: flat cool slate; the only drawn marks are the byte-bud",
-  "dataDisplay": "The budget receipt: horizontal bar split into video and audi",
-  "iconLanguage": "Thin 1.75px instrument marks from the encoder's world: corne",
-  "sectionSequence": [
-    "tool",
-    "worked-examples",
-    "units-and-the-settings-table",
-    "how-the-size-is-verified",
-    "troubleshooting",
-    "faq",
-    "closing-action"
-  ],
-  "density": "comfortable",
-  "motion": "subtle",
-  "motionMotifs": [
-    "The receipt's segments fill in as the encode reports progres",
-    "The fits-stamp settles in with a short scale-settle when the",
-    "prefers-reduced-motion shows every end state at once"
-  ],
-  "typeScale": 1.35,
-  "headingWeight": 700,
-  "headingCase": "none",
-  "contentMeasure": 78,
-  "maxWidth": 1120,
-  "colors": {
     "background": "#eef2f6",
     "surface": "#ffffff",
     "text": "#16232c",
     "accent": "#14587f",
-    "secondary": "#8a4d05",
-    "gradient": {
-      "angle": 180,
-      "from": "#d4e0e8",
-      "to": "#adc4d2"
+    "font": "system-ui, sans-serif"
+  },
+  "visual": {
+    "layoutArchetype": "A workbench: one full-width tool deck owns the fold, and eve",
+    "navigationModel": "One header row: mark and wordmark left, Compress / Pricing /",
+    "heroComposition": "One compact title line only, then the tool deck; no sentence",
+    "radiusFamily": "12px on the deck, cards and figures; 8px on controls and inn",
+    "buttonGeometry": "Filled flat rectangles 48px tall, 8px radius; ink-blue fill",
+    "surfaceTreatment": "White fills one tone step above the slate ground; no shadows",
+    "backgroundTexture": "None: flat cool slate; the only drawn marks are the byte-bud",
+    "dataDisplay": "The budget receipt: horizontal bar split into video and audi",
+    "iconLanguage": "Thin 1.75px instrument marks from the encoder's world: corne",
+    "sectionSequence": [
+      "tool",
+      "worked-examples",
+      "units-and-the-settings-table",
+      "how-the-size-is-verified",
+      "troubleshooting",
+      "faq",
+      "closing-action"
+    ],
+    "density": "comfortable",
+    "motion": "subtle",
+    "motionMotifs": [
+      "The receipt's segments fill in as the encode reports progres",
+      "The fits-stamp settles in with a short scale-settle when the",
+      "prefers-reduced-motion shows every end state at once"
+    ],
+    "typeScale": 1.35,
+    "headingWeight": 700,
+    "headingCase": "none",
+    "contentMeasure": 78,
+    "maxWidth": 1120,
+    "colors": {
+      "background": "#eef2f6",
+      "surface": "#ffffff",
+      "text": "#16232c",
+      "accent": "#14587f",
+      "secondary": "#8a4d05",
+      "gradient": {
+        "angle": 180,
+        "from": "#d4e0e8",
+        "to": "#adc4d2"
+      },
+      "font": "'Inter Tight', sans-serif",
+      "headingFont": "'Geologica', sans-serif"
     },
-    "font": "'Inter Tight', sans-serif",
-    "headingFont": "'Geologica', sans-serif"
-  },
-  "variantDefaults": {
-    "hero": "One compact title line only — no badge row, no second paragr",
-    "faq": "Questions open to answers, one style site-wide, 44px click t",
-    "notReadyPrimary": "Same shape and hue family, fill fades to #a9c6d4 with dark i",
-    "playControl": "One Play/Pause toggle: while playing the icon and aria-label",
-    "primaryButton": "Filled ink-blue #14587f, off-white 600 label, 48px tall, 8px",
-    "secondaryButton": "Underlined text link, 44px hit area; hover turns the label i",
-    "select": "Same family as the text input with appearance:none and a dra",
-    "slider": "6px #c9d4dc track, 22px ink-blue round thumb, tabular value",
-    "textInput": "White fill, 1px #c9d4dc edge, 8px radius, 44px tall; hover e",
-    "uploadArea": "White lining, 2px dashed #14587f edge, 12px radius, one Choo"
-  },
-  "aestheticDirection": "byte-budget bench: cool slate day-light, ink-blue instrument",
-  "customDialect": {
-    "space": {
-      "related": 1,
-      "group": 1.15,
-      "section": 1.2
+    "variantDefaults": {
+      "hero": "One compact title line only — no badge row, no second paragr",
+      "faq": "Questions open to answers, one style site-wide, 44px click t",
+      "notReadyPrimary": "Same shape and hue family, fill fades to #a9c6d4 with dark i",
+      "playControl": "One Play/Pause toggle: while playing the icon and aria-label",
+      "primaryButton": "Filled ink-blue #14587f, off-white 600 label, 48px tall, 8px",
+      "secondaryButton": "Underlined text link, 44px hit area; hover turns the label i",
+      "select": "Same family as the text input with appearance:none and a dra",
+      "slider": "6px #c9d4dc track, 22px ink-blue round thumb, tabular value",
+      "textInput": "White fill, 1px #c9d4dc edge, 8px radius, 44px tall; hover e",
+      "uploadArea": "White lining, 2px dashed #14587f edge, 12px radius, one Choo"
     },
-    "headingTracking": "-0.01em",
-    "displayFloorBoost": 1.1,
-    "textureOpacity": 0,
-    "motion": {
-      "duration": 0.8,
-      "distance": 0.8,
-      "ease": "cubic-bezier(0.3,0,0.2,1)"
-    }
-  },
-  "firstScreenBrief": "",
-  "brandVoice": {
-    "headline": "Under your limit, in bytes.",
-    "lede": "Set the limit, watch the preview, and download an MP4 the tool has verified fits — nothing is uploaded."
-  },
-  "signatureObject": "",
-  "subjectInventory": []
-},
-  "composition": {
-  "root": {
-    "type": "shell",
-    "children": [
-      {
-        "type": "nav"
+    "aestheticDirection": "byte-budget bench: cool slate day-light, ink-blue instrument",
+    "customDialect": {
+      "space": {
+        "related": 1,
+        "group": 1.15,
+        "section": 1.2
       },
-      {
-        "type": "hero",
-        "variant": "one compact title line reading as the tool's name; nothing a",
-        "source": "tool",
-        "emphasis": "lead"
-      },
-      {
-        "type": "tool",
-        "variant": "budget bench deck: left column the drop zone and the limit i",
-        "capability": "mp4-size-compressor",
-        "motion": "the receipt's segments fill as the encode reports; progress"
-      },
-      {
-        "type": "cards",
-        "variant": "worked cases, each with its own arithmetic in tabular numera",
-        "source": "worked-examples",
-        "span": 6
-      },
-      {
-        "type": "prose",
-        "variant": "quiet verification column beside the worked cases",
-        "source": "verify-and-compare",
-        "span": 6
-      },
-      {
-        "type": "row",
-        "children": [
-          {
-            "type": "prose",
-            "source": "units-and-settings",
-            "span": 7
-          },
-          {
-            "type": "table",
-            "variant": "settings budget table, tabular numerals, right-aligned figur",
-            "source": "units-and-settings",
-            "span": 5,
-            "mobilePresentation": "cards"
-          }
-        ]
-      },
-      {
-        "type": "cards",
-        "variant": "one diagnosis per row card, cause first",
-        "source": "troubleshooting"
-      },
-      {
-        "type": "faq",
-        "variant": "questions open to answers, one style site-wide",
-        "source": "faq"
-      },
-      {
-        "type": "actions",
-        "variant": "single closing action in the tool's own verb, linking to #to",
-        "source": "faq",
-        "label": "Compress another video now"
-      },
-      {
-        "type": "footer"
+      "headingTracking": "-0.01em",
+      "displayFloorBoost": 1.1,
+      "textureOpacity": 0,
+      "motion": {
+        "duration": 0.8,
+        "distance": 0.8,
+        "ease": "cubic-bezier(0.3,0,0.2,1)"
       }
-    ]
-  }
-},
-  "routeCompositions": {
-  "/pricing/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "hero",
-          "variant": "one-line headline with the billing toggle and its saving bes",
-          "source": "plans",
-          "emphasis": "lead"
-        },
-        {
-          "type": "cards",
-          "variant": "plan cards side by side on one screen, the recommended card",
-          "source": "plans"
-        },
-        {
-          "type": "table",
-          "variant": "comparison rows grouped under small headings, the recommende",
-          "source": "comparison",
-          "mobilePresentation": "cards"
-        },
-        {
-          "type": "faq",
-          "variant": "collapsed billing, cancelling and refund questions with a di",
-          "source": "comparison"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
+    },
+    "firstScreenBrief": "",
+    "brandVoice": {
+      "headline": "Under your limit, in bytes.",
+      "lede": "Set the limit, watch the preview, and download an MP4 the tool has verified fits — nothing is uploaded."
+    },
+    "signatureObject": "",
+    "subjectInventory": []
   },
-  "/about/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "prose",
-          "source": "how-it-works",
-          "emphasis": "lead"
-        },
-        {
-          "type": "cards",
-          "variant": "plain honest-bound rows, no icons",
-          "source": "what-it-does-not-do"
-        },
-        {
-          "type": "prose",
-          "source": "who-runs-it"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/contact/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "prose",
-          "source": "what-to-write"
-        },
-        {
-          "type": "prose",
-          "variant": "quiet",
-          "source": "what-we-cannot-help-with"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/privacy/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "prose",
-          "source": "what-is-stored",
-          "emphasis": "lead"
-        },
-        {
-          "type": "prose",
-          "source": "your-choices"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/terms/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "prose",
-          "source": "the-service",
-          "emphasis": "lead"
-        },
-        {
-          "type": "prose",
-          "source": "liability"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/refunds/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "prose",
-          "source": "how-to-cancel",
-          "emphasis": "lead"
-        },
-        {
-          "type": "prose",
-          "source": "refund-requests"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/cookies/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "prose",
-          "source": "what-we-store",
-          "emphasis": "lead"
-        },
-        {
-          "type": "prose",
-          "source": "local-storage"
-        },
-        {
-          "type": "prose",
-          "source": "consent"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/refund/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "prose",
-          "source": "eligibility",
-          "emphasis": "lead"
-        },
-        {
-          "type": "prose",
-          "source": "process"
-        },
-        {
-          "type": "prose",
-          "source": "timing"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/": {
+  "composition": {
     "root": {
       "type": "shell",
       "children": [
@@ -710,307 +437,606 @@
         }
       ]
     }
-  }
-},
+  },
+  "routeCompositions": {
+    "/pricing/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "variant": "one-line headline with the billing toggle and its saving bes",
+            "source": "plans",
+            "emphasis": "lead"
+          },
+          {
+            "type": "cards",
+            "variant": "plan cards side by side on one screen, the recommended card",
+            "source": "plans"
+          },
+          {
+            "type": "table",
+            "variant": "comparison rows grouped under small headings, the recommende",
+            "source": "comparison",
+            "mobilePresentation": "cards"
+          },
+          {
+            "type": "faq",
+            "variant": "collapsed billing, cancelling and refund questions with a di",
+            "source": "comparison"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/about/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "prose",
+            "source": "how-it-works",
+            "emphasis": "lead"
+          },
+          {
+            "type": "cards",
+            "variant": "plain honest-bound rows, no icons",
+            "source": "what-it-does-not-do"
+          },
+          {
+            "type": "prose",
+            "source": "who-runs-it"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/contact/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "prose",
+            "source": "what-to-write"
+          },
+          {
+            "type": "prose",
+            "variant": "quiet",
+            "source": "what-we-cannot-help-with"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/privacy/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "prose",
+            "source": "what-is-stored",
+            "emphasis": "lead"
+          },
+          {
+            "type": "prose",
+            "source": "your-choices"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/terms/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "prose",
+            "source": "the-service",
+            "emphasis": "lead"
+          },
+          {
+            "type": "prose",
+            "source": "liability"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/refunds/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "prose",
+            "source": "how-to-cancel",
+            "emphasis": "lead"
+          },
+          {
+            "type": "prose",
+            "source": "refund-requests"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/cookies/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "prose",
+            "source": "what-we-store",
+            "emphasis": "lead"
+          },
+          {
+            "type": "prose",
+            "source": "local-storage"
+          },
+          {
+            "type": "prose",
+            "source": "consent"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/refund/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "prose",
+            "source": "eligibility",
+            "emphasis": "lead"
+          },
+          {
+            "type": "prose",
+            "source": "process"
+          },
+          {
+            "type": "prose",
+            "source": "timing"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "variant": "one compact title line reading as the tool's name; nothing a",
+            "source": "tool",
+            "emphasis": "lead"
+          },
+          {
+            "type": "tool",
+            "variant": "budget bench deck: left column the drop zone and the limit i",
+            "capability": "mp4-size-compressor",
+            "motion": "the receipt's segments fill as the encode reports; progress"
+          },
+          {
+            "type": "cards",
+            "variant": "worked cases, each with its own arithmetic in tabular numera",
+            "source": "worked-examples",
+            "span": 6
+          },
+          {
+            "type": "prose",
+            "variant": "quiet verification column beside the worked cases",
+            "source": "verify-and-compare",
+            "span": 6
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "prose",
+                "source": "units-and-settings",
+                "span": 7
+              },
+              {
+                "type": "table",
+                "variant": "settings budget table, tabular numerals, right-aligned figur",
+                "source": "units-and-settings",
+                "span": 5,
+                "mobilePresentation": "cards"
+              }
+            ]
+          },
+          {
+            "type": "cards",
+            "variant": "one diagnosis per row card, cause first",
+            "source": "troubleshooting"
+          },
+          {
+            "type": "faq",
+            "variant": "questions open to answers, one style site-wide",
+            "source": "faq"
+          },
+          {
+            "type": "actions",
+            "variant": "single closing action in the tool's own verb, linking to #to",
+            "source": "faq",
+            "label": "Compress another video now"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    }
+  },
   "capabilities": [],
   "toolSpecs": [
-  {
-    "id": "mp4-size-compressor",
-    "title": "MP4 size compressor",
-    "jtbd": "Compress a chosen MP4 in the browser to a user-set byte limit, update a short preview when settings change, and download a full playable H.264 MP4 only after verifying it fits the limit.",
-    "inputs": [
-      {
-        "id": "source",
-        "kind": "file",
-        "label": "Choose an MP4",
-        "required": true,
-        "typical": {
-          "kind": "video",
-          "profile": "a 30–90 s phone recording, 20–80 MB, 1080p H.264 MP4"
+    {
+      "id": "mp4-size-compressor",
+      "title": "MP4 size compressor",
+      "jtbd": "Compress a chosen MP4 in the browser to a user-set byte limit, update a short preview when settings change, and download a full playable H.264 MP4 only after verifying it fits the limit.",
+      "inputs": [
+        {
+          "id": "source",
+          "kind": "file",
+          "label": "Choose an MP4",
+          "required": true,
+          "typical": {
+            "kind": "video",
+            "profile": "a 30–90 s phone recording, 20–80 MB, 1080p H.264 MP4"
+          }
+        },
+        {
+          "id": "limit-mb",
+          "kind": "number",
+          "label": "Target file size (MB)",
+          "placeholder": "10",
+          "required": true
+        },
+        {
+          "id": "resolution",
+          "kind": "select",
+          "label": "Resolution",
+          "options": [
+            {
+              "value": "keep",
+              "label": "Keep original"
+            },
+            {
+              "value": "1080",
+              "label": "1080p"
+            },
+            {
+              "value": "720",
+              "label": "720p"
+            },
+            {
+              "value": "480",
+              "label": "480p"
+            }
+          ]
+        },
+        {
+          "id": "keep-audio",
+          "kind": "select",
+          "label": "Audio track",
+          "options": [
+            {
+              "value": "keep",
+              "label": "Keep audio (128 kbps)"
+            },
+            {
+              "value": "drop",
+              "label": "Remove audio"
+            }
+          ]
         }
+      ],
+      "output": {
+        "label": "Byte-verified MP4",
+        "description": "A short preview clearly labelled as a sample, plus a full H.264 MP4 download whose measured size in bytes is shown and confirmed under the target before the download unlocks"
       },
-      {
-        "id": "limit-mb",
-        "kind": "number",
-        "label": "Target file size (MB)",
-        "placeholder": "10",
-        "required": true
-      },
-      {
-        "id": "resolution",
-        "kind": "select",
-        "label": "Resolution",
-        "options": [
-          {
-            "value": "keep",
-            "label": "Keep original"
+      "acceptance": [
+        {
+          "id": "reject-nonpositive",
+          "given": {
+            "limit-mb": "0"
           },
-          {
-            "value": "1080",
-            "label": "1080p"
-          },
-          {
-            "value": "720",
-            "label": "720p"
-          },
-          {
-            "value": "480",
-            "label": "480p"
-          }
-        ]
-      },
-      {
-        "id": "keep-audio",
-        "kind": "select",
-        "label": "Audio track",
-        "options": [
-          {
-            "value": "keep",
-            "label": "Keep audio (128 kbps)"
-          },
-          {
-            "value": "drop",
-            "label": "Remove audio"
-          }
-        ]
-      }
-    ],
-    "output": {
-      "label": "Byte-verified MP4",
-      "description": "A short preview clearly labelled as a sample, plus a full H.264 MP4 download whose measured size in bytes is shown and confirmed under the target before the download unlocks"
-    },
-    "acceptance": [
-      {
-        "id": "reject-nonpositive",
-        "given": {
-          "limit-mb": "0"
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "greater than 0"
+            }
+          ],
+          "actions": [
+            {
+              "do": "upload",
+              "target": "source",
+              "fixture": "video-mp4"
+            },
+            {
+              "do": "click",
+              "target": "@primary"
+            }
+          ],
+          "expectedState": "error"
         },
-        "expect": [
-          {
-            "kind": "contains",
-            "value": "greater than 0"
-          }
-        ],
-        "actions": [
-          {
-            "do": "upload",
-            "target": "source",
-            "fixture": "video-mp4"
+        {
+          "id": "fits-and-downloads",
+          "given": {
+            "limit-mb": "10"
           },
-          {
-            "do": "click",
-            "target": "@primary"
-          }
-        ],
-        "expectedState": "error"
-      },
-      {
-        "id": "fits-and-downloads",
-        "given": {
-          "limit-mb": "10"
-        },
-        "expect": [],
-        "actions": [
-          {
-            "do": "upload",
-            "target": "source",
-            "fixture": "video-mp4"
-          },
-          {
-            "do": "type",
-            "target": "[data-limit-input]",
-            "text": "10"
-          },
-          {
-            "do": "click",
-            "target": "@primary"
-          },
-          {
-            "do": "wait",
-            "ms": 500
-          },
-          {
-            "do": "assert-text",
-            "target": "[data-tool-output]",
-            "contains": "0:02"
-          },
-          {
-            "do": "download",
-            "target": "Download MP4",
-            "type": "mp4",
-            "minSeconds": 1
-          }
-        ]
-      }
+          "expect": [],
+          "actions": [
+            {
+              "do": "upload",
+              "target": "source",
+              "fixture": "video-mp4"
+            },
+            {
+              "do": "type",
+              "target": "[data-limit-input]",
+              "text": "10"
+            },
+            {
+              "do": "click",
+              "target": "@primary"
+            },
+            {
+              "do": "wait",
+              "ms": 500
+            },
+            {
+              "do": "assert-text",
+              "target": "[data-tool-output]",
+              "contains": "0:02"
+            },
+            {
+              "do": "download",
+              "target": "Download MP4",
+              "type": "mp4",
+              "minSeconds": 1
+            }
+          ]
+        }
+      ],
+      "execution": "client",
+      "privacy": "in-browser",
+      "privacyNote": "The video is decoded and re-encoded in the visitor's browser; no bytes are uploaded anywhere."
+    }
+  ],
+  "runtimeRequirements": {
+    "requiresCapability": true,
+    "requiredCapabilityOperations": [],
+    "toolPromises": [
+      "Compress a chosen MP4 in the browser to a user-set byte limit, update a short preview when settings change, and download a full playable H.264 MP4 only after verifying it fits the limit."
     ],
-    "execution": "client",
-    "privacy": "in-browser",
-    "privacyNote": "The video is decoded and re-encoded in the visitor's browser; no bytes are uploaded anywhere."
-  }
-],
-  "runtimeRequirements": {"requiresCapability":true,"requiredCapabilityOperations":[],"toolPromises":["Compress a chosen MP4 in the browser to a user-set byte limit, update a short preview when settings change, and download a full playable H.264 MP4 only after verifying it fits the limit."],"requiresAuth":true,"requiresBilling":false},
+    "requiresAuth": true,
+    "requiresBilling": false
+  },
   "publicSalesAllowed": false,
-  "freeFirstLaunch": {"reason":"no_domain","deferred":["own_domain","google_sign_in","live_payment_keys"],"reviewPricing":true},
-  "runtimePrivacy": {"analytics":"aggregate","requiresConsent":false},
+  "runtimePrivacy": {
+    "analytics": "aggregate",
+    "requiresConsent": false
+  },
   "demandSelectionHash": "579f9c4d95f638e2973cde3e776e14a3930f3346d598530871f8b3d4f575e90e",
   "assetPlan": [
-  {
-    "path": "/images/entities/budget-1080p-25mb.svg",
-    "subject": "1080p, ~3.2 Mbps video + 128 kbps audio",
-    "purpose": "",
-    "alt": "1080p, ~3.2 Mbps video + 128 kbps audio",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "budget-1080p-25mb",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/budget-720p-18mb.svg",
-    "subject": "720p, ~2.4 Mbps video + 96 kbps audio",
-    "purpose": "",
-    "alt": "720p, ~2.4 Mbps video + 96 kbps audio",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "budget-720p-18mb",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/budget-480p-10mb.svg",
-    "subject": "480p, ~1.2 Mbps video + 64 kbps audio",
-    "purpose": "",
-    "alt": "480p, ~1.2 Mbps video + 64 kbps audio",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "budget-480p-10mb",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/plan-batch.svg",
-    "subject": "Files per batch",
-    "purpose": "",
-    "alt": "Files per batch",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "plan-batch",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/plan-maxfile.svg",
-    "subject": "Largest single file",
-    "purpose": "",
-    "alt": "Largest single file",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "plan-maxfile",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  }
-],
+    {
+      "path": "/images/entities/budget-1080p-25mb.svg",
+      "subject": "1080p, ~3.2 Mbps video + 128 kbps audio",
+      "purpose": "",
+      "alt": "1080p, ~3.2 Mbps video + 128 kbps audio",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "budget-1080p-25mb",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/budget-720p-18mb.svg",
+      "subject": "720p, ~2.4 Mbps video + 96 kbps audio",
+      "purpose": "",
+      "alt": "720p, ~2.4 Mbps video + 96 kbps audio",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "budget-720p-18mb",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/budget-480p-10mb.svg",
+      "subject": "480p, ~1.2 Mbps video + 64 kbps audio",
+      "purpose": "",
+      "alt": "480p, ~1.2 Mbps video + 64 kbps audio",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "budget-480p-10mb",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/plan-batch.svg",
+      "subject": "Files per batch",
+      "purpose": "",
+      "alt": "Files per batch",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "plan-batch",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/plan-maxfile.svg",
+      "subject": "Largest single file",
+      "purpose": "",
+      "alt": "Largest single file",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "plan-maxfile",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    }
+  ],
   "recipeCss": ":root{--background:#eef2f6;--surface:#ffffff;--surface-alt:#e2e9ef;--text:#16232c;--text-soft:#44545f;--accent:#14587f;--accent-strong:#0d3f5c;--on-accent:#f4f8fb;--audio:#8a4d05;--line:#c9d4dc;--radius:12px;--radius-control:8px;--font-display:'Geologica',sans-serif;--font-body:'Inter Tight',sans-serif}body{background:var(--background);color:var(--text);font-family:var(--font-body)}h1,h2,h3{font-family:var(--font-display);font-weight:700;letter-spacing:-0.01em}a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid var(--accent);outline-offset:2px}.footer a:focus-visible{outline-color:var(--on-accent)}",
-  "qualityData": {"cloudUploads":false,"retentionDays":0,"donation":false},
+  "qualityData": {
+    "cloudUploads": false,
+    "retentionDays": 0,
+    "donation": false
+  },
   "qualityContractVersion": "site-factory-v2.1@2.1.0",
   "runtimeCapabilityTruth": {
-  "executableCapabilityIds": [
-    "mp4-size-compressor"
+    "executableCapabilityIds": [
+      "mp4-size-compressor"
+    ],
+    "authE2E": false,
+    "billingE2E": false,
+    "backendMode": "WORKER_REQUIRED"
+  },
+  "fontLinks": [
+    "https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;700&display=swap",
+    "https://fonts.googleapis.com/css2?family=Geologica:wght@400;700&display=swap"
   ],
-  "authE2E": false,
-  "billingE2E": false,
-  "backendMode": "WORKER_REQUIRED"
-},
-  "fontLinks": ["https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;700&display=swap","https://fonts.googleapis.com/css2?family=Geologica:wght@400;700&display=swap"],
   "ogImage": null,
   "brandLogo": "/brand/logo.svg",
   "footerGroups": [
-  {
-    "title": "Product",
-    "links": [
-      {
-        "label": "Compress a video",
-        "href": "/"
-      },
-      {
-        "label": "Pricing",
-        "href": "/pricing/"
-      }
-    ]
-  },
-  {
-    "title": "Company",
-    "links": [
-      {
-        "label": "About",
-        "href": "/about/"
-      },
-      {
-        "label": "Contact support",
-        "href": "/contact/"
-      }
-    ]
-  },
-  {
-    "title": "Legal",
-    "links": [
-      {
-        "label": "Privacy policy",
-        "href": "/privacy/"
-      },
-      {
-        "label": "Terms of service",
-        "href": "/terms/"
-      },
-      {
-        "label": "Refunds and cancellation",
-        "href": "/refunds/"
-      },
-      {
-        "label": "Refund policy",
-        "href": "/refund/"
-      },
-      {
-        "label": "Cookie policy",
-        "href": "/cookies/"
-      }
-    ]
+    {
+      "title": "Product",
+      "links": [
+        {
+          "label": "Compress a video",
+          "href": "/"
+        },
+        {
+          "label": "Pricing",
+          "href": "/pricing/"
+        }
+      ]
+    },
+    {
+      "title": "Company",
+      "links": [
+        {
+          "label": "About",
+          "href": "/about/"
+        },
+        {
+          "label": "Contact support",
+          "href": "/contact/"
+        }
+      ]
+    },
+    {
+      "title": "Legal",
+      "links": [
+        {
+          "label": "Privacy policy",
+          "href": "/privacy/"
+        },
+        {
+          "label": "Terms of service",
+          "href": "/terms/"
+        },
+        {
+          "label": "Refunds and cancellation",
+          "href": "/refunds/"
+        },
+        {
+          "label": "Refund policy",
+          "href": "/refund/"
+        },
+        {
+          "label": "Cookie policy",
+          "href": "/cookies/"
+        }
+      ]
+    }
+  ],
+  "footerNote": "MP4 Compressor is an independent site run by its owner; it is not affiliated with Discord, VEED, FreeConvert, 8mb.video or VideoSmaller. Compression runs on your own device, and results depend on your browser.",
+  "freeFirstLaunch": {
+    "reason": "no_domain",
+    "deferred": [
+      "own_domain",
+      "google_sign_in",
+      "live_payment_keys"
+    ],
+    "reviewPricing": true
   }
-],
-  "footerNote": "MP4 Compressor is an independent site run by its owner; it is not affiliated with Discord, VEED, FreeConvert, 8mb.video or VideoSmaller. Compression runs on your own device, and results depend on your browser."
 }

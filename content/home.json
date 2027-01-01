@@ -2,7 +2,7 @@
   "title": "MP4 Compressor – Compress to a File Size Limit",
   "description": "Set a size limit, preview the trade-offs, and download a playable MP4 checked against your byte limit. Free compression runs on your device.",
   "h1": "MP4 Compressor",
-  "heroText": "Type the limit your recipient allows, and MP4 Compressor re-encodes your video to fit under it. The compression runs entirely in your browser, so nothing is uploaded. You watch a short preview to judge the quality, and the full file is offered only after the tool checks its actual size against your target. Free, with no sign-up, one full file at a time — plans add batches and larger files.",
+  "heroText": "Type the size limit your recipient allows, and MP4 Compressor re-encodes the video to fit under it — entirely in your browser, nothing uploaded. Free, no sign-up.",
   "ctas": [
     {
       "label": "See plans for batches and bigger files",
@@ -12,7 +12,7 @@
   ],
   "sections": [
     {
-      "id": "tool",
+      "id": "size-limit",
       "title": "Compress to your size limit",
       "body": "Pick your MP4, type the target file size you need — 10 MB for a chat app, 25 MB for an email attachment, or any number — and the MP4 compressor re-encodes the video to land just under it. The output is an H.264 MP4, the version of MP4 that plays on phones, laptops and in chat apps without extra software. As you adjust the limit and the quality settings, a short preview refreshes so you can see and hear what the trade-off looks like before you commit. The full download MP4 is unlocked only after the tool has measured the finished file's actual size and confirmed it fits under your limit."
     },
@@ -114,7 +114,7 @@
             "observedAt": "2027-01-01"
           }
         ],
-        "lastCheckedAt": "2027-01-01"
+        "lastCheckedAt": null
       }
     },
     {
@@ -136,9 +136,18 @@
         },
         {
           "title": "What this tool does not do",
-          "body": "It compresses MP4 files in the browser to a byte limit. It does not convert other formats, trim or edit footage, host the result for sharing, or run on servers at all. Batches, saved settings and larger single files belong to the paid plans — the [pricing page](/pricing/) carries the exact limits, and [about](/about/) explains how the whole approach was verified."
+          "body": "The MP4 compressor compresses MP4 files in the browser to a byte limit. It does not convert other formats, trim or edit footage, host the result for sharing, or run on servers at all. Batches, saved settings and larger single files belong to the paid plans — the [pricing page](/pricing/) carries the exact limits, and [about](/about/) explains how the whole approach was verified."
         }
-      ]
+      ],
+      "table": {
+        "caption": "Where your file goes in each approach",
+        "columns": ["Approach", "Your file's route", "Check before download"],
+        "rows": [
+          { "cells": ["This tool, in your browser", "Never leaves the device", "Exact byte count; the download unlocks only under your target"] },
+          { "cells": ["Server tools (8mb.video)", "Uploaded, kept up to 90 minutes, then deleted", "None before you download"] },
+          { "cells": ["Manual tools (VEED)", "Uploaded again for every export attempt", "You judge each export yourself"] }
+        ]
+      }
     },
     {
       "id": "troubleshooting",
@@ -147,7 +156,7 @@
       "items": [
         {
           "title": "The file fits but the recipient still rejects it",
-          "body": "Something between the two definitions of a megabyte is usually to blame (see units above). Set the target 5% lower and recompress; the preview and byte check make the retry cheap."
+          "body": "Something between the two definitions of a megabyte is usually to blame (see units above). Set the target 5% lower and recompress; the MP4 compressor's preview and byte check make the retry cheap."
         },
         {
           "title": "Quality is too soft after compression",
@@ -159,7 +168,7 @@
         },
         {
           "title": "My file will not load",
-          "body": "The tool takes MP4 files. Some phones save MOV, and some apps produce MKV or WebM — those are different containers the tool does not convert. Re-export as MP4 in the app that made the recording, then compress."
+          "body": "The MP4 compressor takes MP4 files. Some phones save MOV, and some apps produce MKV or WebM — those are different containers the tool does not convert. Re-export as MP4 in the app that made the recording, then compress."
         },
         {
           "title": "The preview has no sound",
@@ -179,7 +188,19 @@
           "title": "When no setting can save the target",
           "body": "If the tool reports the limit is not reachable at usable quality, believe it: the arithmetic of bytes per second has already decided. Your options are outside the encoder — a higher limit, a shorter clip, fewer frames, or no audio track. A compressor that silently ships an unwatchable file would cost you the delivery either way, just later and with less explanation."
         }
-      ]
+      ],
+      "table": {
+        "caption": "One symptom, one setting to change",
+        "columns": ["Symptom", "Change this first"],
+        "rows": [
+          { "cells": ["Fits your number, still rejected", "Set the target 5% lower and recompress"] },
+          { "cells": ["Picture too soft", "Drop the resolution a step instead of the bitrate again"] },
+          { "cells": ["Voices out of sync", "Raise the bitrate, or split the long file into parts"] },
+          { "cells": ["Will not load", "Re-export MOV, MKV or WebM as MP4 first"] },
+          { "cells": ["Preview silent", "Play the original — the source may have no audio track"] },
+          { "cells": ["Blocky dark scenes", "Raise the bitrate budget slightly or drop the resolution"] }
+        ]
+      }
     },
     {
       "id": "faq",

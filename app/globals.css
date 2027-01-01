@@ -14,6 +14,7 @@
   --negative: #a63f2a;
   --accent-soft: #e3edf3;
   --sink: #f6f9fb;
+  --field-edge: #66788a;
 }
 
 html {
@@ -235,8 +236,14 @@ h1, h2, h3, h4 {
   margin-top: 4px;
 }
 .hx-drop-browse {
-  color: var(--accent-strong);
-  text-decoration: underline;
+  display: inline-block;
+  margin-top: 12px;
+  background: var(--accent);
+  color: var(--on-accent);
+  padding: 10px 20px;
+  border-radius: var(--radius-control);
+  font-weight: 700;
+  text-decoration: none;
 }
 
 .hx-sample-btn {
@@ -321,7 +328,7 @@ h1, h2, h3, h4 {
 .hx-select {
   width: 100%;
   min-height: 44px;
-  border: 1px solid var(--line);
+  border: 1px solid var(--field-edge);
   border-radius: var(--radius-control);
   background: var(--surface);
   color: var(--text);

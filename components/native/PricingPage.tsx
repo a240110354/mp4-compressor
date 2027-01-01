@@ -144,6 +144,12 @@ export default function PricingPage({ route, content, config }: PageProps) {
         <header className="ss-page-head">
           <div className="ss-container">
             <h1>{content.h1}</h1>
+            {route.lastModified ? (
+              <p className="ss-doc-date">
+                {formatMessage(t.lastUpdated, { date: "" })}
+                <time dateTime={route.lastModified}>{route.lastModified}</time>
+              </p>
+            ) : null}
             <div className="ss-page-intro">{inline(content.heroText)}</div>
             <p className="ss-callout" role="note">
               {t.pricingSoonNote}

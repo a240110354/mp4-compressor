@@ -1,6 +1,6 @@
 {
   "title": "Pricing | MP4 Compressor",
-  "description": "Plans for compressing bigger MP4 batches: Pro from $5 a month, Studio from $15. Cancel anytime. The browser compressor stays free.",
+  "description": "MP4 Compressor pricing: the browser compressor stays free, and the Pro and Studio plans for bigger files and batches are coming soon.",
   "h1": "MP4 Compressor pricing",
   "heroText": "The compressor on the home page is free to use in your browser. The plans are for people who compress bigger files or whole batches at once: larger single files, more files per job, and saved settings you can reuse. [Compress a video now](/)",
   "ctas": [],
@@ -59,7 +59,7 @@
             "recordKey": "plan-maxfile"
           }
         ],
-        "lastCheckedAt": "2027-01-01"
+        "lastCheckedAt": null
       }
     }
   ],

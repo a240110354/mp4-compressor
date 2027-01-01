@@ -434,9 +434,8 @@ export default function Mp4Compressor({ strings }: { strings: UiStrings }) {
               <path d="M4 15v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3" />
             </svg>
           </span>
-          <span className="hx-drop-title">
-            {t.dropHere} <span className="hx-drop-browse">{t.browse}</span>
-          </span>
+          <span className="hx-drop-title">{t.dropHere}</span>
+          <span className="hx-drop-browse">{t.browse}</span>
           <span className="hx-drop-note">{t.fileNote}</span>
         </label>
       )}
@@ -451,7 +450,7 @@ export default function Mp4Compressor({ strings }: { strings: UiStrings }) {
           {t.trySample}
         </button>
         <span className="hx-sample-note">
-          {t.trySampleNote} {t.sampleCredit}
+          {t.trySampleNote}
         </span>
       </div>
       <div className="hx-fields">
