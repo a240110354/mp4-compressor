@@ -523,34 +523,6 @@
       ]
     }
   },
-  "/account/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "actions",
-          "variant": "one Google sign-in action with what it unlocks beside it",
-          "source": "what-your-account-does",
-          "label": "Sign in with Google"
-        },
-        {
-          "type": "prose",
-          "source": "what-your-account-does"
-        },
-        {
-          "type": "prose",
-          "variant": "quiet",
-          "source": "without-an-account"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
   "/privacy/": {
     "root": {
       "type": "shell",
