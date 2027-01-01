@@ -107,7 +107,7 @@ export default function Mp4Compressor({ strings }: { strings: UiStrings }) {
 
   const limitValue = Number(limitMb);
   const limitValid = Number.isFinite(limitValue) && limitValue > 0;
-  const canRun = Boolean(file) && limitValid;
+  const canRun = Boolean(file);
   const dataState =
     phase === "result"
       ? "result"
