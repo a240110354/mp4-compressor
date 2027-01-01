@@ -1,0 +1,55 @@
+{
+  "title": "Contact Support | MP4 Compressor",
+  "description": "Write to MP4 Compressor: a result that looks wrong, a billing question, or a privacy request.",
+  "h1": "Contact support",
+  "heroText": "Use the form on this page to reach the person who runs MP4 Compressor. Every message is read; a clear one gets a clear answer faster.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "what-to-write",
+      "title": "What to write about",
+      "body": "Three kinds of messages are useful here.",
+      "items": [
+        {
+          "title": "A result that looks wrong",
+          "body": "Say the original file's size in megabytes, the target file size limit you set, the resolution and frame rate of the source, which browser you used, and what you expected. Without those, a wrong-looking result is hard to trace."
+        },
+        {
+          "title": "A plan or billing question",
+          "body": "Include the email on your account and what the charge or plan looks like from your side."
+        },
+        {
+          "title": "A privacy request",
+          "body": "Ask for your account data or its deletion, with the email on the account."
+        }
+      ]
+    },
+    {
+      "id": "what-we-cannot-help-with",
+      "title": "What we cannot help with",
+      "body": "We cannot help with material you do not have the rights to compress, and we do not give general video-editing advice: this site compresses, it does not teach editing. Anything else, send it through the form below, or see [pricing](/pricing/) for plan questions, [refunds and cancellation](/refunds/) for cancelling, or [about](/about/) for how the tool works."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://site.example/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Contact support",
+            "item": "https://site.example/contact/"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "MP4 Compressor",
+  "short_name": "MP4 Compressor",
+  "description": "Set a size limit, preview the trade-offs, and download a playable MP4 checked against your byte limit. Free compression runs on your device.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#eef2f6",
+  "theme_color": "#eef2f6",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "title": "MP4 Compressor Cookie Policy",
+  "description": "MP4 Compressor uses only the cookies sign-in and checkout need. No advertising or tracking cookies, and how to clear them.",
+  "h1": "Cookie policy",
+  "heroText": "",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "what-we-store",
+      "title": "What this site stores in your browser",
+      "body": "MP4 Compressor sets no advertising, analytics or tracking cookies of any kind. The only cookies here are the ones sign-in and checkout need to keep you signed in and complete a payment, and they come from those services, not from us measuring you. Your compression jobs themselves never leave your device."
+    },
+    {
+      "id": "local-storage",
+      "title": "Saved presets and history",
+      "body": "If you save presets or keep a job history, those live in your browser's own local storage on your device, not in cookies and not on a server of ours. Clearing your browser data for this site removes them. [Our privacy policy](/privacy/) describes everything the site stores."
+    },
+    {
+      "id": "consent",
+      "title": "Consent and withdrawal",
+      "body": "Because the only cookies are the ones sign-in and checkout require, the site does not ask for a consent choice before you use it, and none is needed to compress a file without signing in. If you want the site to hold no cookies at all, clear this site's cookies in your browser settings and use the tool signed out. Questions about what is stored go through the message form on our [contact page](/contact/)."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Do you use Google Analytics or ad cookies?",
+      "answer": "No. MP4 Compressor sets no advertising, analytics or tracking cookies. The only cookies are the ones sign-in and checkout need, and saved presets sit in your browser's local storage, not in cookies at all."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "MP4 Compressor Cookie Policy"
+  }
+}

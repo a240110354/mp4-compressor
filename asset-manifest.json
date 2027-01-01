@@ -1,0 +1,10 @@
+{
+  "available": [
+    "/images/entities/budget-1080p-25mb.svg",
+    "/images/entities/budget-720p-18mb.svg",
+    "/images/entities/budget-480p-10mb.svg",
+    "/images/entities/plan-batch.svg",
+    "/images/entities/plan-maxfile.svg"
+  ],
+  "missing": []
+}

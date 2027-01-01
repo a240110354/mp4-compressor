@@ -1,0 +1,291 @@
+{
+  "title": "MP4 Compressor – Compress to a File Size Limit",
+  "description": "Set a size limit, preview the trade-offs, and download a playable MP4 checked against your byte limit. Free compression runs on your device.",
+  "h1": "MP4 Compressor",
+  "heroText": "Type the limit your recipient allows, and MP4 Compressor re-encodes your video to fit under it. The compression runs entirely in your browser, so nothing is uploaded. You watch a short preview to judge the quality, and the full file is offered only after the tool checks its actual size against your target. Free, with no sign-up, one full file at a time — plans add batches and larger files.",
+  "ctas": [
+    {
+      "label": "See plans for batches and bigger files",
+      "href": "/pricing/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "tool",
+      "title": "Compress to your size limit",
+      "body": "Pick your MP4, type the target file size you need — 10 MB for a chat app, 25 MB for an email attachment, or any number — and the MP4 compressor re-encodes the video to land just under it. The output is an H.264 MP4, the version of MP4 that plays on phones, laptops and in chat apps without extra software. As you adjust the limit and the quality settings, a short preview refreshes so you can see and hear what the trade-off looks like before you commit. The full download MP4 is unlocked only after the tool has measured the finished file's actual size and confirmed it fits under your limit."
+    },
+    {
+      "id": "worked-examples",
+      "title": "Three ways people hit a limit",
+      "body": "These worked examples use plain arithmetic you can check yourself: a video's size in bytes is its total bitrate multiplied by how long it runs. Each one shows the inputs, the setting that meets the target file size, and what to verify before sending. Try the same numbers on your own file above — the MP4 compressor's preview tells you within seconds whether the plan works.",
+      "items": [
+        {
+          "title": "60-second phone clip into a 25 MB email",
+          "body": "A 1080p phone recording often lands around 30–45 MB for a minute. A 25 MB limit allows roughly 25,000,000 bytes × 8 ÷ 60 seconds ≈ 3.3 Mbps of total bitrate. Reserve about 128 kbps for the audio track, and the picture gets roughly 3.2 Mbps — comfortably sharp at 1080p for a minute of footage. Verify by playing the result end to end and checking the file's size on your disk before attaching it."
+        },
+        {
+          "title": "30-second clip under 10 MB for a chat app",
+          "body": "Short clips are harder than long ones, because the limit divides by fewer seconds. 10,000,000 bytes × 8 ÷ 30 ≈ 2.7 Mbps total. Dropping the resolution to 720p costs little on a phone screen and lets the bitrate go further; chat apps re-encode anyway, so fine detail is lost regardless. Check that voices stay in sync with lips in the preview — that is the first thing heavy compression breaks."
+        },
+        {
+          "title": "When the limit is simply too low",
+          "body": "A 5 MB limit on a 10-minute lecture gives 5,000,000 × 8 ÷ 600 ≈ 67 kbps for everything, picture and audio track combined. No setting produces watchable video at that budget. The honest fixes are outside the tool: raise the limit, split the recording into shorter parts, or strip the audio track where speech matters less than the slides. The tool says when a target cannot be met at usable quality rather than handing you an unwatchable file."
+        },
+        {
+          "title": "A week of clips for a course portal",
+          "body": "An instructor uploading six-minute videos to a portal with a 100 MB cap repeats the same arithmetic each week: 100,000,000 × 8 ÷ 360 ≈ 2.2 Mbps total per file. The free tool does one file at a time; the Pro plan's 10-file batch and saved presets remove the retyping between uploads."
+        }
+      ],
+      "steps": [
+        {
+          "title": "Read your limit, in bytes",
+          "body": "Find out what the recipient actually allows and whether they count a megabyte as 1,000,000 bytes or 1,048,576. When in doubt, set your target file size about 5% under the stated limit — a file that just fits on paper is the one that bounces. The tool shows the exact byte count of the finished file, so there is no rounding to argue with at the last moment."
+        },
+        {
+          "title": "Judge the preview, not the percentage saved",
+          "body": "A compression percentage tells you nothing about whether the video is watchable. Watch the preview for motion (sports and handheld footage fall apart first), small text (screen recordings), and faces. If a setting looks soft, lower the resolution one step instead of starving the bitrate further. Listen once for voices drifting out of sync; sync problems cannot be judged from a screenshot."
+        },
+        {
+          "title": "Send the verified file, not the preview",
+          "body": "The preview is a short sample, not the deliverable. The full download MP4 appears after the tool has checked its actual size in bytes against your limit — that check is the whole point. Download it, play it once from start to finish, then attach or upload it. If your recipient rejects it anyway, measure which side miscounted (see the units section below) rather than recompressing blind."
+        }
+      ]
+    },
+    {
+      "id": "units-and-settings",
+      "title": "What the numbers mean",
+      "body": "Compression settings stop being guesswork once you know what each unit buys. These are the four that decide whether your video fits its target file size and still looks right. An MP4 compressor can only redistribute bytes; these units decide where the bytes go.",
+      "items": [
+        {
+          "title": "Bytes, MB and MiB",
+          "body": "A byte is the unit every file size is measured in; a megabyte is a million of them, and a mebibyte (MiB) is 1,048,576. Upload forms and chat apps usually say MB, so the tool works in MB and shows the exact byte count underneath, where there is no ambiguity. When a limit is tight, the difference between the two definitions is up to 4.9% — enough to push an apparent fit over the edge."
+        },
+        {
+          "title": "Resolution",
+          "body": "Resolution is the pixel count of the picture: 1080p is 1920 × 1080, 720p is 1280 × 720. A 720p frame has 44% of the pixels of a 1080p frame, so dropping the resolution roughly halves the bytes the picture needs at the same quality. Watch the preview after each step down: detail-heavy footage (text, maps, code) degrades faster than talking heads."
+        },
+        {
+          "title": "The audio track",
+          "body": "The audio track is the sound stream packed alongside the picture. Stereo audio at 128 kbps costs about 16 KB per second, or roughly 0.96 MB per minute, which the tool budgets before spending bytes on the picture. Music-heavy audio needs more; speech needs less. Removing the audio track entirely is the largest single saving available when the sound does not matter."
+        },
+        {
+          "title": "H.264",
+          "body": "H.264 is the video codec — the compression method — inside virtually every MP4 that plays everywhere. Re-encoding to H.264 at a chosen bitrate is how this MP4 compressor meets a fixed byte target precisely, because the encoder spends exactly the budget it is given. Newer codecs squeeze more quality from the same bytes but are not accepted by every app, which is why the output here stays H.264."
+        }
+      ],
+      "table": {
+        "caption": "What one minute of video costs at common settings (approximate budgets)",
+        "columns": [
+          "Setting",
+          "Total budget for 60 s",
+          "Best for"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "1080p, ~3.2 Mbps video + 128 kbps audio",
+              "~25 MB",
+              "Email attachments and portals with a 25 MB cap"
+            ],
+            "status": "working",
+            "recordKey": "budget-1080p-25mb",
+            "observedAt": "2027-01-01"
+          },
+          {
+            "cells": [
+              "720p, ~2.4 Mbps video + 96 kbps audio",
+              "~18 MB",
+              "Tight caps just under 20 MB"
+            ],
+            "status": "working",
+            "recordKey": "budget-720p-18mb",
+            "observedAt": "2027-01-01"
+          },
+          {
+            "cells": [
+              "480p, ~1.2 Mbps video + 64 kbps audio",
+              "~9.5 MB",
+              "Chat-app limits around 8–10 MB"
+            ],
+            "status": "working",
+            "recordKey": "budget-480p-10mb",
+            "observedAt": "2027-01-01"
+          }
+        ],
+        "lastCheckedAt": "2027-01-01"
+      }
+    },
+    {
+      "id": "verify-and-compare",
+      "title": "How the size is verified",
+      "body": "A free MP4 compressor that promises a size and ships an approximation wastes your time. Here the finished file's actual size is read in bytes directly from the output — the same property browsers expose for any file, [documented in the File API](https://developer.mozilla.org/en-US/docs/Web/API/Blob/size) — and the full download only unlocks once that number sits under your target file size. The short preview is clearly labelled as a sample so it is never mistaken for the final video.",
+      "items": [
+        {
+          "title": "Local processing, nothing uploaded",
+          "body": "The whole compression runs inside your browser on your own device. Your video is never uploaded to a server, which is why there is no queue and no waiting on someone else's machine. [VideoSmaller](https://videosmaller.com/) works the same way and states plainly that everything happens on your own device (read 2027-01-01)."
+        },
+        {
+          "title": "Compared with server-based tools",
+          "body": "[8mb.video](https://8mb.video/) compresses to a picked size on its own servers, keeps uploads for up to 90 minutes, then deletes them (read 2027-01-01). That means your file leaves your computer and sits on someone else's hardware for a while. This browser MP4 compressor never does that, and there is no account to create first."
+        },
+        {
+          "title": "Compared with manual setting tools",
+          "body": "[VEED's MP4 compressor](https://www.veed.io/tools/video-compressor/mp4-compressor) asks you to pick a resolution and adjust bit rate and frame rate by hand, then export (read 2027-01-01). Manual control is flexible, but each try costs another full export. Here the preview and the byte check close that loop before the full encode, so reaching a target takes fewer attempts."
+        },
+        {
+          "title": "What this tool does not do",
+          "body": "It compresses MP4 files in the browser to a byte limit. It does not convert other formats, trim or edit footage, host the result for sharing, or run on servers at all. Batches, saved settings and larger single files belong to the paid plans — the [pricing page](/pricing/) carries the exact limits, and [about](/about/) explains how the whole approach was verified."
+        }
+      ]
+    },
+    {
+      "id": "troubleshooting",
+      "title": "If something goes wrong",
+      "body": "Most problems with a compressed video fall into a handful of patterns. Each fix below names the cause, so you can change the right setting on the first retry instead of guessing. When an MP4 compressor's output misbehaves, the cause is almost always one of these six.",
+      "items": [
+        {
+          "title": "The file fits but the recipient still rejects it",
+          "body": "Something between the two definitions of a megabyte is usually to blame (see units above). Set the target 5% lower and recompress; the preview and byte check make the retry cheap."
+        },
+        {
+          "title": "Quality is too soft after compression",
+          "body": "Lower the resolution one step rather than pushing bitrate down again, or accept a slightly larger target file size if the recipient allows one. Fast motion and small text are the first casualties; a talking-head clip tolerates far more compression."
+        },
+        {
+          "title": "Voices drift out of sync",
+          "body": "Heavy compression on long files can break audio sync. Re-encode at a higher bitrate, or split a long recording into shorter parts first. Always check sync in the preview before the final encode, not after sending."
+        },
+        {
+          "title": "My file will not load",
+          "body": "The tool takes MP4 files. Some phones save MOV, and some apps produce MKV or WebM — those are different containers the tool does not convert. Re-export as MP4 in the app that made the recording, then compress."
+        },
+        {
+          "title": "The preview has no sound",
+          "body": "Some source files carry no audio track at all, and a muted preview with a silent result means exactly that. Play the original first; if it has sound but the preview does not, that is worth reporting through the contact page with the file's details."
+        },
+        {
+          "title": "Blocky patches in dark scenes",
+          "body": "Low-bitrate H.264 shows blocking first in shadows and gradients, where neighbouring blocks differ least. If the preview shows it, raise the bitrate budget slightly or drop the resolution. Blockiness in the full file but not the preview means the sample slice came from an easier part of the video; check a busier moment next time."
+        }
+      ],
+      "steps": [
+        {
+          "title": "Diagnose before the second attempt",
+          "body": "A retry that changes two settings at once teaches you nothing. Change one — target size, resolution, bitrate or audio track — and watch the preview. Two or three measured attempts almost always beat a dozen blind ones, because each result tells you which direction the budget moves in."
+        },
+        {
+          "title": "When no setting can save the target",
+          "body": "If the tool reports the limit is not reachable at usable quality, believe it: the arithmetic of bytes per second has already decided. Your options are outside the encoder — a higher limit, a shorter clip, fewer frames, or no audio track. A compressor that silently ships an unwatchable file would cost you the delivery either way, just later and with less explanation."
+        }
+      ]
+    },
+    {
+      "id": "faq",
+      "title": "Faq",
+      "body": "Questions this page has not answered yet, in the words people actually ask them."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Does my video get uploaded anywhere?",
+      "answer": "No. The compression runs entirely inside your browser on your own device, so the file never leaves your computer and nothing is stored on a server. You can even disconnect from the internet once the page has loaded and keep working. This is the main difference from server-based compressors, which receive your file, process it remotely and hold it briefly before deleting it. If a result ever looks wrong, you can report it through the form on the contact page."
+    },
+    {
+      "question": "What size can I compress to?",
+      "answer": "Any target file size you type, in megabytes — 8, 10, 25, 100, or a custom number you type into the MP4 compressor. Common limits are email attachments at around 25 MB and chat apps at 8–20 MB. The tool warns you when a limit is not reachable at watchable quality for your video's length, because spreading too few bytes across too many minutes produces an unwatchable result. In that case it says so instead of handing you a broken file."
+    },
+    {
+      "question": "Is it really free, and what do the paid plans add?",
+      "answer": "Compressing one full file at a time is free, with no sign-up: preview, byte check and complete download included. The paid plans for this MP4 compressor are for people who do this repeatedly: they add batch processing (10 or 50 files per batch), much larger single files (up to 4 GB or 8 GB) and saved settings presets. Full prices and limits are on the pricing page, and refunds are covered by a separate policy."
+    },
+    {
+      "question": "Why is the preview shorter than my video?",
+      "answer": "The preview is a short sample slice rendered from the same settings so you can judge quality quickly; encoding the entire video for every adjustment would take minutes. It is labelled as a sample and is not the deliverable. The full file is only produced — and its actual size checked against your limit in bytes — once you are satisfied with the preview and start the final compression."
+    },
+    {
+      "question": "What if the finished file is still over the limit?",
+      "answer": "The download only unlocks when the file fits, so an over-limit result is never offered as success. If the tool reports the target cannot be met at usable quality, the honest options are a higher limit, a shorter clip, or removing the audio track. Very tight limits on long videos are arithmetic, not stubbornness: bytes per second fall below what any encoder can use."
+    },
+    {
+      "question": "Which browsers and devices work?",
+      "answer": "Recent desktop browsers such as Chrome or Edge handle the largest files comfortably, because this browser-based MP4 compressor uses the device's memory and processor. Phones and tablets work for typical short clips; a very long or high-resolution source may exhaust a phone's memory. If a file fails to load or a result looks wrong on your setup, tell the contact page what file you used and what you expected, and it can be investigated."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://site.example/#software",
+        "name": "MP4 Compressor",
+        "applicationCategory": "MultimediaApplication",
+        "operatingSystem": "Any (browser-based)",
+        "description": "Compress an MP4 in your browser to a file size limit you set, with a preview of the trade-offs and a full download checked against the limit.",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "MP4 Compressor"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Does my video get uploaded anywhere?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. The compression runs entirely inside your browser on your own device, so the file never leaves your computer and nothing is stored on a server."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What size can I compress to?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Any target file size you type, in megabytes. The tool warns you when a limit is not reachable at watchable quality for your video's length."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is it really free, and what do the paid plans add?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Compressing one full file at a time is free, with no sign-up. Paid plans add batch processing, larger single files and saved presets."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why is the preview shorter than my video?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The preview is a short sample slice rendered from the same settings so you can judge quality quickly; the full file is produced once you start the final compression."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What if the finished file is still over the limit?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The download only unlocks when the file fits. If the target cannot be met at usable quality, the tool says so rather than handing you a broken file."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Which browsers and devices work?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Recent desktop browsers such as Chrome or Edge handle the largest files; phones and tablets work for typical short clips."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

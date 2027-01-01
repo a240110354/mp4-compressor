@@ -1,0 +1,57 @@
+{
+  "title": "Refunds and Cancellation | MP4 Compressor",
+  "description": "How to cancel an MP4 Compressor plan, when renewal stops, and how refund requests are handled.",
+  "h1": "Refunds and cancellation",
+  "heroText": "You can cancel a paid plan at any time. Cancelling stops the next renewal; you keep full access until the end of the period you already paid for.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "how-to-cancel",
+      "title": "How to cancel",
+      "body": "Cancel in your account settings, or send a message through the [contact form](/contact/) with the email on the account. The renewal charge simply does not happen.",
+      "items": [
+        {
+          "title": "Refunds",
+          "body": "Refund requests are handled case by case by the site's owner: message us with the email on the account, what you were charged, and what went wrong. Payment runs through Stripe, which shows each charge on your statement."
+        },
+        {
+          "title": "Related terms",
+          "body": "The billing rules are part of the [terms of service](/terms/); plan prices and what each includes are on [pricing](/pricing/)."
+        }
+      ]
+    },
+    {
+      "id": "refund-requests",
+      "title": "Refund requests",
+      "body": "Refund requests are handled case by case by the site's owner: message us with the email on the account, what you were charged, and what went wrong. Payment runs through Stripe, which shows each charge on your statement.",
+      "items": [
+        {
+          "title": "Related terms",
+          "body": "The billing rules are part of the [terms of service](/terms/); plan prices and what each includes are on [pricing](/pricing/)."
+        }
+      ]
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://site.example/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Refunds and cancellation",
+            "item": "https://site.example/refunds/"
+          }
+        ]
+      }
+    ]
+  }
+}

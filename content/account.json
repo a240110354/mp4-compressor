@@ -1,0 +1,70 @@
+{
+  "title": "Account | MP4 Compressor",
+  "description": "Sign in to carry your plan's limits, saved presets and subscription settings with you.",
+  "h1": "Account",
+  "heroText": "An account is only needed for the paid plans. Sign in and your plan's larger per-file limits and batch size work on any device, your saved presets are there when you come back, and your subscription is managed in one place.",
+  "ctas": [
+    {
+      "label": "Sign in with Google",
+      "href": "/account/",
+      "primary": true,
+      "action": "google_login"
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-your-account-does",
+      "title": "What your account does",
+      "body": "Signing in ties the plan you bought on [pricing](/pricing/) to you rather than to one browser session, so a job started on your laptop finishes on your desktop with the same limits. Nothing about your videos is stored in the account: compression is local processing on your device, and each finished MP4 for playback is downloaded by you when the file size limit check passes.",
+      "items": [
+        {
+          "title": "Saved presets",
+          "body": "Keep the size targets you use most so a familiar job needs no re-typing."
+        },
+        {
+          "title": "Subscription settings",
+          "body": "Switch billing period or cancel; cancellation keeps access to the end of the paid period, as described under [refunds and cancellation](/refunds/)."
+        }
+      ]
+    },
+    {
+      "id": "without-an-account",
+      "title": "Without an account",
+      "body": "The free compressor on the [home page](/) runs with no sign-in at all. If that is all you need, no account is required."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        "headline": "Account",
+        "author": {
+          "@type": "Organization",
+          "name": "MP4 Compressor"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "MP4 Compressor"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://site.example/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Account",
+            "item": "https://site.example/account/"
+          }
+        ]
+      }
+    ]
+  }
+}

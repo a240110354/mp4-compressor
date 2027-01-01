@@ -1,0 +1,51 @@
+{
+  "title": "Terms of Service | MP4 Compressor",
+  "description": "The terms for using MP4 Compressor: the free tool, paid plans, acceptable use and liability.",
+  "h1": "Terms of service",
+  "heroText": "These terms cover the free browser tool and the paid plans on this site.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "the-service",
+      "title": "The service",
+      "body": "MP4 Compressor re-encodes the video you choose on your own device and returns a downloadable MP4 that fits a size target you set. The tool is provided as is: results depend on your device and browser, and we do not guarantee a specific outcome for every input.",
+      "items": [
+        {
+          "title": "Paid plans",
+          "body": "Plans renew at the price and period shown on the pricing page until cancelled. Cancelling stops the next renewal; see refunds and cancellation for the details."
+        },
+        {
+          "title": "Acceptable use",
+          "body": "Compress only material you have the rights to. We may suspend an account used unlawfully."
+        }
+      ]
+    },
+    {
+      "id": "liability",
+      "title": "Liability",
+      "body": "To the extent the law allows, the site's owner is not liable for lost files or indirect damages. Keep your originals; the tool never modifies the file you selected. Questions about these terms go through the [contact form](/contact/)."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://site.example/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Terms of service",
+            "item": "https://site.example/terms/"
+          }
+        ]
+      }
+    ]
+  }
+}

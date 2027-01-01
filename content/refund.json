@@ -1,0 +1,39 @@
+{
+  "title": "MP4 Compressor Refund Policy",
+  "description": "How to ask for a refund on a Pro or Studio plan: who qualifies, how to request it and when the money is back.",
+  "h1": "Refund policy",
+  "heroText": "",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "eligibility",
+      "title": "When a refund is due",
+      "body": "If a paid Pro or Studio plan does not deliver what its plan card on our [pricing page](/pricing/) promises, tell us within the billing period you paid for and we refund that period in full. A period where the plan worked as described is not refundable, and Pro and Studio are two separate plans: a refund of one is not a refund of the other."
+    },
+    {
+      "id": "process",
+      "title": "How to request a refund",
+      "body": "Send your request through the message form on our [contact page](/contact/) from the email on the account, and include the plan you bought, the date you paid and what went wrong. We read every message and reply with the decision; no phone call or ticket number is needed."
+    },
+    {
+      "id": "timing",
+      "title": "When the money is back",
+      "body": "Approved refunds go back to the card or account you paid from, through the same payment provider that took the payment. Providers usually post the money within a few business days; we have no way to speed that part up. Cancelling a subscription so it does not renew is a separate step, described on [Refunds and cancellation](/refunds/)."
+    }
+  ],
+  "faq": [
+    {
+      "question": "What happens to my plan after a refund?",
+      "answer": "A refunded billing period ends when the refund is issued, so the plan's larger batch and file limits stop working at that point. Your account stays open on the Free tier. If you paid again by mistake within one period, say so in your request and we sort it out."
+    },
+    {
+      "question": "Do you refund taxes or bank fees?",
+      "answer": "The checkout states any tax at the time of payment, and a refund returns what you actually paid, taxes included. Bank-side currency or transfer fees are outside this policy, so check with your bank if your statement shows more than the plan price."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "MP4 Compressor Refund Policy"
+  }
+}
